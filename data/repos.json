@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "339,866",
-    "today_stars": "694 stars today",
+    "stars": "340,762",
+    "today_stars": "1,125 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -1444,20 +1444,20 @@
     "url": "https://github.com/Alishahryar1/free-claude-code",
     "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
     "lang": "Python",
-    "stars": "69,566",
-    "today_stars": "415 stars today",
+    "stars": "77,542",
+    "today_stars": "397 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-13"
+    "date": "2026-12-06"
   },
   "ggml-org/llama.cpp": {
     "name": "ggml-org/llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
     "desc": "LLM inference in C/C++",
     "lang": "C++",
-    "stars": "134,730",
-    "today_stars": "176 stars today",
+    "stars": "137,762",
+    "today_stars": "173 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-13"
+    "date": "2026-12-06"
   },
   "alibaba/open-code-review": {
     "name": "alibaba/open-code-review",
@@ -1534,10 +1534,10 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "desc": "Chrome DevTools for coding agents",
     "lang": "TypeScript",
-    "stars": "60,724",
-    "today_stars": "158 stars today",
+    "stars": "61,110",
+    "today_stars": "345 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "dream-num/univer": {
     "name": "dream-num/univer",
@@ -1694,10 +1694,10 @@
     "url": "https://github.com/cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
     "lang": "TypeScript",
-    "stars": "21,745",
-    "today_stars": "279 stars today",
+    "stars": "21,987",
+    "today_stars": "274 stars today",
     "category": "Web 开发",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "jingyaogong/minimind": {
     "name": "jingyaogong/minimind",
@@ -1864,20 +1864,20 @@
     "url": "https://github.com/bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": "91,133",
-    "today_stars": "49 stars today",
+    "stars": "91,380",
+    "today_stars": "307 stars today",
     "category": "其他",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "thesysdev/openui": {
     "name": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": "17,518",
-    "today_stars": "231 stars today",
+    "stars": "18,551",
+    "today_stars": "964 stars today",
     "category": "Web 开发",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "andrewyng/openworker": {
     "name": "andrewyng/openworker",
@@ -1924,9 +1924,69 @@
     "url": "https://github.com/Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": "31,526",
-    "today_stars": "66 stars today",
+    "stars": "32,174",
+    "today_stars": "499 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
+  },
+  "jundot/omlx": {
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": "24,570",
+    "today_stars": "81 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-06"
+  },
+  "unslothai/unsloth": {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": "81,356",
+    "today_stars": "181 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-06"
+  },
+  "Niko1221/Strata": {
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": "52,378",
+    "today_stars": "804 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-06"
+  },
+  "figma/mcp-server-guide": {
+    "name": "figma/mcp-server-guide",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "desc": "A guide on how to use the Figma MCP server",
+    "lang": "Python",
+    "stars": "2,455",
+    "today_stars": "14 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-06"
+  },
+  "VoltAgent/awesome-design-md": {
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": "135,210",
+    "today_stars": "1,600 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-06"
+  },
+  "ArnasDon/wacrm": {
+    "name": "ArnasDon/wacrm",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": "3,357",
+    "today_stars": "167 stars today",
+    "category": "Web 开发",
+    "date": "2026-12-06"
   }
 }
