@@ -8,20 +8,20 @@
 - 🗂 分类索引：[`categories.md`](./categories.md) （按用途归类，找工具直接查这里）
 
 <!-- LATEST:START -->
-### 最新一期 · 2026-12-06
+### 最新一期 · 2026-12-07
 
-- [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.
-- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — Bitcoin Core integration/staging tree
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) — LLM inference in C/C++
-- [cursor/plugins](https://github.com/cursor/plugins) — Cursor plugin specification and official plugins
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — Bitcoin Core integration/staging tree
+- [andrewyng/openworker](https://github.com/andrewyng/openworker) — （无简介）
+- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+- [jesdga95/basalt](https://github.com/jesdga95/basalt) — Local inference engine optimized for NVIDIA Blackwell
+- [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - [thesysdev/openui](https://github.com/thesysdev/openui) — The Open Standard for Generative UI
-- [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
-> 完整 Top 14 见 [当日日报](daily/2026-12-06.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 12 见 [当日日报](daily/2026-12-07.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）

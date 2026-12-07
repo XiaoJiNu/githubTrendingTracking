@@ -1534,10 +1534,10 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "desc": "Chrome DevTools for coding agents",
     "lang": "TypeScript",
-    "stars": "61,110",
-    "today_stars": "345 stars today",
+    "stars": "61,540",
+    "today_stars": "405 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "dream-num/univer": {
     "name": "dream-num/univer",
@@ -1864,30 +1864,30 @@
     "url": "https://github.com/bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": "91,380",
-    "today_stars": "307 stars today",
+    "stars": "91,914",
+    "today_stars": "276 stars today",
     "category": "其他",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "thesysdev/openui": {
     "name": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": "18,551",
-    "today_stars": "964 stars today",
+    "stars": "19,860",
+    "today_stars": "1,056 stars today",
     "category": "Web 开发",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "andrewyng/openworker": {
     "name": "andrewyng/openworker",
     "url": "https://github.com/andrewyng/openworker",
     "desc": "（无简介）",
     "lang": "Python",
-    "stars": "20,568",
-    "today_stars": "297 stars today",
+    "stars": "21,700",
+    "today_stars": "427 stars today",
     "category": "其他",
-    "date": "2026-12-05"
+    "date": "2026-12-07"
   },
   "Universidade-Livre/ciencia-da-computacao": {
     "name": "Universidade-Livre/ciencia-da-computacao",
@@ -1914,50 +1914,50 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "7,349",
-    "today_stars": "28 stars today",
+    "stars": "8,128",
+    "today_stars": "73 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-05"
+    "date": "2026-12-07"
   },
   "Infisical/infisical": {
     "name": "Infisical/infisical",
     "url": "https://github.com/Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": "32,174",
-    "today_stars": "499 stars today",
+    "stars": "32,788",
+    "today_stars": "702 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "jundot/omlx": {
     "name": "jundot/omlx",
     "url": "https://github.com/jundot/omlx",
     "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "lang": "Python",
-    "stars": "24,570",
-    "today_stars": "81 stars today",
+    "stars": "24,869",
+    "today_stars": "306 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "unslothai/unsloth": {
     "name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": "81,356",
-    "today_stars": "181 stars today",
+    "stars": "81,850",
+    "today_stars": "476 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "Niko1221/Strata": {
     "name": "Niko1221/Strata",
     "url": "https://github.com/Niko1221/Strata",
     "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "lang": "C++",
-    "stars": "52,378",
-    "today_stars": "804 stars today",
+    "stars": "55,132",
+    "today_stars": "1,170 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "figma/mcp-server-guide": {
     "name": "figma/mcp-server-guide",
@@ -1984,9 +1984,29 @@
     "url": "https://github.com/ArnasDon/wacrm",
     "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "lang": "TypeScript",
-    "stars": "3,357",
-    "today_stars": "167 stars today",
+    "stars": "3,747",
+    "today_stars": "357 stars today",
     "category": "Web 开发",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
+  },
+  "jesdga95/basalt": {
+    "name": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": "3,684",
+    "today_stars": "304 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-07"
+  },
+  "RinDig/icm-architect": {
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": "7,767",
+    "today_stars": "2,723 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-07"
   }
 }
