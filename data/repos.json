@@ -174,10 +174,10 @@
     "url": "https://github.com/ruvnet/ruflo",
     "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
     "lang": "TypeScript",
-    "stars": "77,895",
-    "today_stars": "684 stars today",
+    "stars": "83,176",
+    "today_stars": "135 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-10-21"
+    "date": "2026-12-08"
   },
   "Graphify-Labs/graphify": {
     "name": "Graphify-Labs/graphify",
@@ -384,10 +384,10 @@
     "url": "https://github.com/nodejs/node",
     "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
     "lang": "JavaScript",
-    "stars": "123,657",
-    "today_stars": "62 stars today",
+    "stars": "123,673",
+    "today_stars": "79 stars today",
     "category": "Web 开发",
-    "date": "2026-11-13"
+    "date": "2026-12-08"
   },
   "aws/agent-toolkit-for-aws": {
     "name": "aws/agent-toolkit-for-aws",
@@ -1174,10 +1174,10 @@
     "url": "https://github.com/prometheus/prometheus",
     "desc": "The Prometheus monitoring system and time series database.",
     "lang": "Go",
-    "stars": "67,491",
-    "today_stars": "322 stars today",
+    "stars": "68,308",
+    "today_stars": "42 stars today",
     "category": "系统 / 底层",
-    "date": "2026-11-08"
+    "date": "2026-12-08"
   },
   "microsoft/vscode": {
     "name": "microsoft/vscode",
@@ -1534,10 +1534,10 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "desc": "Chrome DevTools for coding agents",
     "lang": "TypeScript",
-    "stars": "61,540",
-    "today_stars": "405 stars today",
+    "stars": "61,979",
+    "today_stars": "400 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "dream-num/univer": {
     "name": "dream-num/univer",
@@ -1874,10 +1874,10 @@
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": "19,860",
-    "today_stars": "1,056 stars today",
+    "stars": "21,151",
+    "today_stars": "1,182 stars today",
     "category": "Web 开发",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "andrewyng/openworker": {
     "name": "andrewyng/openworker",
@@ -1914,10 +1914,10 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "8,128",
-    "today_stars": "73 stars today",
+    "stars": "8,891",
+    "today_stars": "713 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "Infisical/infisical": {
     "name": "Infisical/infisical",
@@ -1944,10 +1944,10 @@
     "url": "https://github.com/unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": "81,850",
-    "today_stars": "476 stars today",
+    "stars": "82,347",
+    "today_stars": "464 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "Niko1221/Strata": {
     "name": "Niko1221/Strata",
@@ -1994,19 +1994,129 @@
     "url": "https://github.com/jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": "3,684",
-    "today_stars": "304 stars today",
+    "stars": "4,349",
+    "today_stars": "616 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "RinDig/icm-architect": {
     "name": "RinDig/icm-architect",
     "url": "https://github.com/RinDig/icm-architect",
     "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "lang": "Python",
-    "stars": "7,767",
-    "today_stars": "2,723 stars today",
+    "stars": "9,557",
+    "today_stars": "1,704 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
+  },
+  "helm/helm": {
+    "name": "helm/helm",
+    "url": "https://github.com/helm/helm",
+    "desc": "The Kubernetes Package Manager",
+    "lang": "Go",
+    "stars": "30,645",
+    "today_stars": "17 stars today",
+    "category": "开发工具",
+    "date": "2026-12-08"
+  },
+  "prettier/prettier": {
+    "name": "prettier/prettier",
+    "url": "https://github.com/prettier/prettier",
+    "desc": "Prettier is an opinionated code formatter.",
+    "lang": "JavaScript",
+    "stars": "52,531",
+    "today_stars": "17 stars today",
+    "category": "开发工具",
+    "date": "2026-12-08"
+  },
+  "fluxcd/flux2": {
+    "name": "fluxcd/flux2",
+    "url": "https://github.com/fluxcd/flux2",
+    "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "lang": "Go",
+    "stars": "8,598",
+    "today_stars": "5 stars today",
+    "category": "开发工具",
+    "date": "2026-12-08"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "name": "rohitg00/ai-engineering-from-scratch",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "lang": "Python",
+    "stars": "82,131",
+    "today_stars": "219 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-08"
+  },
+  "elastic/elasticsearch": {
+    "name": "elastic/elasticsearch",
+    "url": "https://github.com/elastic/elasticsearch",
+    "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+    "lang": "Java",
+    "stars": "79,000",
+    "today_stars": "40 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-08"
+  },
+  "magnitudedev/magnitude": {
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": "12,372",
+    "today_stars": "1,416 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-08"
+  },
+  "rancher/rancher": {
+    "name": "rancher/rancher",
+    "url": "https://github.com/rancher/rancher",
+    "desc": "Complete container management platform",
+    "lang": "Go",
+    "stars": "26,132",
+    "today_stars": "2 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-08"
+  },
+  "goharbor/harbor": {
+    "name": "goharbor/harbor",
+    "url": "https://github.com/goharbor/harbor",
+    "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "lang": "Go",
+    "stars": "29,888",
+    "today_stars": "22 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-08"
+  },
+  "zeux/meshoptimizer": {
+    "name": "zeux/meshoptimizer",
+    "url": "https://github.com/zeux/meshoptimizer",
+    "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+    "lang": "C++",
+    "stars": "9,222",
+    "today_stars": "60 stars today",
+    "category": "其他",
+    "date": "2026-12-08"
+  },
+  "grafana/loki": {
+    "name": "grafana/loki",
+    "url": "https://github.com/grafana/loki",
+    "desc": "Like Prometheus, but for logs.",
+    "lang": "Go",
+    "stars": "29,413",
+    "today_stars": "28 stars today",
+    "category": "其他",
+    "date": "2026-12-08"
+  },
+  "jackwener/OpenCLI": {
+    "name": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "lang": "JavaScript",
+    "stars": "32,524",
+    "today_stars": "576 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-08"
   }
 }

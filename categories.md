@@ -2,18 +2,24 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（132）
+## 🤖 AI / 机器学习（137）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | [2026-12-07](daily/2026-12-07.md) |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-07](daily/2026-12-07.md) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe… | [2026-12-08](daily/2026-12-08.md) |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | [2026-12-08](daily/2026-12-08.md) |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-08](daily/2026-12-08.md) |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Support… | [2026-12-08](daily/2026-12-08.md) |
+| [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | [2026-12-08](daily/2026-12-08.md) |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an IC… | [2026-12-08](daily/2026-12-08.md) |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn AI Engineering! Learn it. Build it. Ship it for others… | [2026-12-08](daily/2026-12-08.md) |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your… | [2026-12-08](daily/2026-12-08.md) |
+| [rancher/rancher](https://github.com/rancher/rancher) | Complete container management platform | [2026-12-08](daily/2026-12-08.md) |
+| [goharbor/harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to… | [2026-12-08](daily/2026-12-08.md) |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Make Any Website your CLI & automate your logged-in Chrome f… | [2026-12-08](daily/2026-12-08.md) |
 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets, … | [2026-12-07](daily/2026-12-07.md) |
 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SSD caching … | [2026-12-07](daily/2026-12-07.md) |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Support… | [2026-12-07](daily/2026-12-07.md) |
 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install fo… | [2026-12-07](daily/2026-12-07.md) |
-| [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | [2026-12-07](daily/2026-12-07.md) |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an IC… | [2026-12-07](daily/2026-12-07.md) |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-06](daily/2026-12-06.md) |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod… | [2026-12-06](daily/2026-12-06.md) |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | [2026-12-06](daily/2026-12-06.md) |
@@ -129,7 +135,6 @@
 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | The open alternative to Salesforce, designed for AI. | [2026-10-22](daily/2026-10-22.md) |
 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | Solution for long term memory for agent coding CLIs and to f… | [2026-10-22](daily/2026-10-22.md) |
 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | The job search that runs on your machine. AI job application… | [2026-10-21](daily/2026-10-21.md) |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe… | [2026-10-21](daily/2026-10-21.md) |
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | [2026-10-21](daily/2026-10-21.md) |
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | A complete AI agency at your fingertips - From frontend wiza… | [2026-10-21](daily/2026-10-21.md) |
 | [wshobson/agents](https://github.com/wshobson/agents) | Multi-harness agentic plugin marketplace for Claude Code, Co… | [2026-10-21](daily/2026-10-21.md) |
@@ -139,10 +144,13 @@
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 把任意 AI Agent 变成 AI 科学家：177 个验证过的技能 + 100+ 科学数据库 | [2026-10-15](daily/2026-10-15.md) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 独立审计 AI Agent：120 秒内回答「Agent 是否在做该做的事」 | [2026-10-15](daily/2026-10-15.md) |
 
-## 🛠 开发工具（11）
+## 🛠 开发工具（14）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | [2026-12-08](daily/2026-12-08.md) |
+| [prettier/prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | [2026-12-08](daily/2026-12-08.md) |
+| [fluxcd/flux2](https://github.com/fluxcd/flux2) | Open and extensible continuous delivery solution for Kuberne… | [2026-12-08](daily/2026-12-08.md) |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-… | [2026-12-04](daily/2026-12-04.md) |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | Modern Docker Management, Designed for Everyone | [2026-11-19](daily/2026-11-19.md) |
 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial… | [2026-11-10](daily/2026-11-10.md) |
@@ -159,7 +167,8 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-07](daily/2026-12-07.md) |
+| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-12-08](daily/2026-12-08.md) |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-08](daily/2026-12-08.md) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont… | [2026-12-07](daily/2026-12-07.md) |
 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | [2026-12-06](daily/2026-12-06.md) |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node Version Manager - POSIX-compliant bash script to manage… | [2026-11-19](daily/2026-11-19.md) |
@@ -168,7 +177,6 @@
 | [jquery/jquery](https://github.com/jquery/jquery) | jQuery JavaScript Library | [2026-11-19](daily/2026-11-19.md) |
 | [solidjs/solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library fo… | [2026-11-19](daily/2026-11-19.md) |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | [2026-11-15](daily/2026-11-15.md) |
-| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-11-13](daily/2026-11-13.md) |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | A context-compression plugin for month-long single sessions … | [2026-11-11](daily/2026-11-11.md) |
 | [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | A batteries-included framework for building web apps | [2026-11-11](daily/2026-11-11.md) |
 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that… | [2026-11-10](daily/2026-11-10.md) |
@@ -179,17 +187,18 @@
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | （无简介） | [2026-11-03](daily/2026-11-03.md) |
 | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘… | [2026-10-29](daily/2026-10-29.md) |
 
-## ⚙️ 系统 / 底层（17）
+## ⚙️ 系统 / 底层（18）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | [2026-12-08](daily/2026-12-08.md) |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [2026-12-08](daily/2026-12-08.md) |
 | [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | [2026-12-04](daily/2026-12-04.md) |
 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | [2026-12-04](daily/2026-12-04.md) |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, writte… | [2026-11-19](daily/2026-11-19.md) |
 | [block/buzz](https://github.com/block/buzz) | A hive mind communication platform | [2026-11-14](daily/2026-11-14.md) |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social ne… | [2026-11-11](daily/2026-11-11.md) |
 | [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | Multi-Joint dynamics with Contact. A general purpose physics… | [2026-11-11](daily/2026-11-11.md) |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | [2026-11-08](daily/2026-11-08.md) |
 | [mbillow/localthings](https://github.com/mbillow/localthings) | Control your Samsung appliances from Home Assistant over you… | [2026-11-08](daily/2026-11-08.md) |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software… | [2026-11-07](daily/2026-11-07.md) |
 | [nushell/nushell](https://github.com/nushell/nushell) | A new type of shell | [2026-11-07](daily/2026-11-07.md) |
@@ -220,10 +229,12 @@
 | --- | --- | --- |
 | [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术… | [2026-10-25](daily/2026-10-25.md) |
 
-## 📦 其他（18）
+## 📦 其他（20）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast… | [2026-12-08](daily/2026-12-08.md) |
+| [grafana/loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | [2026-12-08](daily/2026-12-08.md) |
 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | [2026-12-07](daily/2026-12-07.md) |
 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | （无简介） | [2026-12-07](daily/2026-12-07.md) |
 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 🎓 Um caminho para a educação autodidata em Ciência da Comput… | [2026-12-05](daily/2026-12-05.md) |
