@@ -24,10 +24,10 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "35,215",
-    "today_stars": "117 stars today",
+    "stars": "35,719",
+    "today_stars": "438 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "name": "K-Dense-AI/scientific-agent-skills",
@@ -2054,20 +2054,20 @@
     "url": "https://github.com/elastic/elasticsearch",
     "desc": "Free and Open Source, Distributed, RESTful Search Engine",
     "lang": "Java",
-    "stars": "79,199",
-    "today_stars": "196 stars today",
+    "stars": "79,357",
+    "today_stars": "233 stars today",
     "category": "系统 / 底层",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "magnitudedev/magnitude": {
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": "14,024",
-    "today_stars": "1,585 stars today",
+    "stars": "15,888",
+    "today_stars": "1,750 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "rancher/rancher": {
     "name": "rancher/rancher",
@@ -2124,30 +2124,30 @@
     "url": "https://github.com/hindsightai/hindsight",
     "desc": "Hindsight: Agent Memory That Learns",
     "lang": "Python",
-    "stars": "66,948",
-    "today_stars": "1,563 stars today",
+    "stars": "69,272",
+    "today_stars": "2,236 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "PurpleDoubleD/locally-uncensored": {
     "name": "PurpleDoubleD/locally-uncensored",
     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "lang": "TypeScript",
-    "stars": "5,759",
-    "today_stars": "463 stars today",
+    "stars": "6,954",
+    "today_stars": "1,094 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "langbot-app/LangBot": {
     "name": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
-    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": "20,282",
-    "today_stars": "282 stars today",
+    "stars": "21,307",
+    "today_stars": "845 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "ethanplusai/sellbird": {
     "name": "ethanplusai/sellbird",
@@ -2164,9 +2164,59 @@
     "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
     "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
     "lang": "CSS",
-    "stars": "9,323",
-    "today_stars": "217 stars today",
+    "stars": "10,664",
+    "today_stars": "1,193 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
+  },
+  "forcedotcom/sf-skills": {
+    "name": "forcedotcom/sf-skills",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "lang": "Python",
+    "stars": "1,272",
+    "today_stars": "4 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-10"
+  },
+  "NousResearch/hermes-agent": {
+    "name": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": "269,974",
+    "today_stars": "376 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-10"
+  },
+  "zed-industries/gpui": {
+    "name": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "lang": "Rust",
+    "stars": "4,187",
+    "today_stars": "918 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-10"
+  },
+  "koala73/worldmonitor": {
+    "name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": "92,078",
+    "today_stars": "104 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-10"
+  },
+  "MiniMax-AI/minimax-code": {
+    "name": "MiniMax-AI/minimax-code",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "lang": "TypeScript",
+    "stars": "2,853",
+    "today_stars": "200 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-10"
   }
 }

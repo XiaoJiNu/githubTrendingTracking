@@ -2,22 +2,27 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（142）
+## 🤖 AI / 机器学习（147）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-09](daily/2026-12-09.md) |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-10](daily/2026-12-10.md) |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your… | [2026-12-10](daily/2026-12-10.md) |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns | [2026-12-10](daily/2026-12-10.md) |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image… | [2026-12-10](daily/2026-12-10.md) |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Production-grade platform for building agentic IM bots - 生产级… | [2026-12-10](daily/2026-12-10.md) |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak… | [2026-12-10](daily/2026-12-10.md) |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building… | [2026-12-10](daily/2026-12-10.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-10](daily/2026-12-10.md) |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that co… | [2026-12-10](daily/2026-12-10.md) |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST AP… | [2026-12-10](daily/2026-12-10.md) |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | MiniMax Code: Delivering Intelligence Under Cost and Attenti… | [2026-12-10](daily/2026-12-10.md) |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe… | [2026-12-09](daily/2026-12-09.md) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | [2026-12-09](daily/2026-12-09.md) |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-09](daily/2026-12-09.md) |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Support… | [2026-12-09](daily/2026-12-09.md) |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your… | [2026-12-09](daily/2026-12-09.md) |
 | [rancher/rancher](https://github.com/rancher/rancher) | Complete container management platform | [2026-12-09](daily/2026-12-09.md) |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns | [2026-12-09](daily/2026-12-09.md) |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image… | [2026-12-09](daily/2026-12-09.md) |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Production-grade platform for building agentic IM bots - 生产级… | [2026-12-09](daily/2026-12-09.md) |
 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | Sellbird (formerly Harvey): the open-source outreach platfor… | [2026-12-09](daily/2026-12-09.md) |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak… | [2026-12-09](daily/2026-12-09.md) |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | [2026-12-08](daily/2026-12-08.md) |
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an IC… | [2026-12-08](daily/2026-12-08.md) |
 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn AI Engineering! Learn it. Build it. Ship it for others… | [2026-12-08](daily/2026-12-08.md) |
@@ -196,7 +201,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [2026-12-09](daily/2026-12-09.md) |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [2026-12-10](daily/2026-12-10.md) |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | [2026-12-08](daily/2026-12-08.md) |
 | [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | [2026-12-04](daily/2026-12-04.md) |
 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | [2026-12-04](daily/2026-12-04.md) |
