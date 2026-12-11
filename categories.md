@@ -2,21 +2,26 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（147）
+## 🤖 AI / 机器学习（150）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-10](daily/2026-12-10.md) |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-12](daily/2026-12-12.md) |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with in… | [2026-12-12](daily/2026-12-12.md) |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the… | [2026-12-12](daily/2026-12-12.md) |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns | [2026-12-12](daily/2026-12-12.md) |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A… | [2026-12-12](daily/2026-12-12.md) |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak… | [2026-12-12](daily/2026-12-12.md) |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building… | [2026-12-12](daily/2026-12-12.md) |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that co… | [2026-12-12](daily/2026-12-12.md) |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST AP… | [2026-12-12](daily/2026-12-12.md) |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | MiniMax Code: Delivering Intelligence Under Cost and Attenti… | [2026-12-12](daily/2026-12-12.md) |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-… | [2026-12-12](daily/2026-12-12.md) |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Private AI agents for highly regulated teams, and for anyone… | [2026-12-12](daily/2026-12-12.md) |
+| [weave-os/router](https://github.com/weave-os/router) | Model router for agentic systems. Routes every prompt to the… | [2026-12-12](daily/2026-12-12.md) |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your… | [2026-12-10](daily/2026-12-10.md) |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns | [2026-12-10](daily/2026-12-10.md) |
 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image… | [2026-12-10](daily/2026-12-10.md) |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Production-grade platform for building agentic IM bots - 生产级… | [2026-12-10](daily/2026-12-10.md) |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak… | [2026-12-10](daily/2026-12-10.md) |
-| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building… | [2026-12-10](daily/2026-12-10.md) |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-10](daily/2026-12-10.md) |
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that co… | [2026-12-10](daily/2026-12-10.md) |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST AP… | [2026-12-10](daily/2026-12-10.md) |
-| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | MiniMax Code: Delivering Intelligence Under Cost and Attenti… | [2026-12-10](daily/2026-12-10.md) |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe… | [2026-12-09](daily/2026-12-09.md) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | [2026-12-09](daily/2026-12-09.md) |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-09](daily/2026-12-09.md) |
@@ -80,7 +85,6 @@
 | [shadcn/improve](https://github.com/shadcn/improve) | Use your most capable model to audit your codebase and write… | [2026-11-12](daily/2026-11-12.md) |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | [2026-11-11](daily/2026-11-11.md) |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | Garry's Opinionated OpenClaw/Hermes Agent Brain | [2026-11-10](daily/2026-11-10.md) |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with in… | [2026-11-08](daily/2026-11-08.md) |
 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | [2026-11-08](daily/2026-11-08.md) |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | [2026-11-08](daily/2026-11-08.md) |
 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU … | [2026-11-08](daily/2026-11-08.md) |
@@ -135,7 +139,6 @@
 | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Official, AWS-supported MCP servers, skills, and plugins to … | [2026-10-25](daily/2026-10-25.md) |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini dire… | [2026-10-25](daily/2026-10-25.md) |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive security skills… | [2026-10-24](daily/2026-10-24.md) |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the… | [2026-10-23](daily/2026-10-23.md) |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and … | [2026-10-23](daily/2026-10-23.md) |
 | [supabase/supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedi… | [2026-10-23](daily/2026-10-23.md) |
 | [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL) | Minecraft 启动器 Plain Craft Launcher（PCL）。 | [2026-10-23](daily/2026-10-23.md) |
@@ -197,10 +200,11 @@
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | （无简介） | [2026-11-03](daily/2026-11-03.md) |
 | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘… | [2026-10-29](daily/2026-10-29.md) |
 
-## ⚙️ 系统 / 底层（18）
+## ⚙️ 系统 / 底层（19）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [xtool-org/xtool](https://github.com/xtool-org/xtool) | Cross-platform Xcode replacement. Build and deploy iOS apps … | [2026-12-12](daily/2026-12-12.md) |
 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [2026-12-10](daily/2026-12-10.md) |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | [2026-12-08](daily/2026-12-08.md) |
 | [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | [2026-12-04](daily/2026-12-04.md) |
@@ -227,22 +231,17 @@
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 全自动 AI Agent 系统，可执行复杂的渗透测试任务 | [2026-10-15](daily/2026-10-15.md) |
 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 美国国家安全局开源的软件逆向工程（SRE）框架 | [2026-10-15](daily/2026-10-15.md) |
 
-## 📱 移动开发（1）
-
-| 仓库 | 一句话简介 | 上榜日期 |
-| --- | --- | --- |
-| [xtool-org/xtool](https://github.com/xtool-org/xtool) | 跨平台 Xcode 替代品：在 Linux/Windows/macOS 上用 SwiftPM 构建部署 iOS 应用 | [2026-10-15](daily/2026-10-15.md) |
-
 ## 📚 学习资源（1）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
 | [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术… | [2026-10-25](daily/2026-10-25.md) |
 
-## 📦 其他（20）
+## 📦 其他（21）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | （无简介） | [2026-12-12](daily/2026-12-12.md) |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast… | [2026-12-08](daily/2026-12-08.md) |
 | [grafana/loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | [2026-12-08](daily/2026-12-08.md) |
 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | [2026-12-07](daily/2026-12-07.md) |

@@ -24,10 +24,10 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "35,719",
-    "today_stars": "438 stars today",
+    "stars": "36,351",
+    "today_stars": "469 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "name": "K-Dense-AI/scientific-agent-skills",
@@ -112,12 +112,12 @@
   "xtool-org/xtool": {
     "name": "xtool-org/xtool",
     "url": "https://github.com/xtool-org/xtool",
-    "desc": "跨平台 Xcode 替代品：在 Linux/Windows/macOS 上用 SwiftPM 构建部署 iOS 应用",
-    "lang": "",
-    "stars": "",
-    "today_stars": "",
-    "category": "移动开发",
-    "date": "2026-10-15"
+    "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "lang": "Swift",
+    "stars": "17,280",
+    "today_stars": "531 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-12"
   },
   "MadsLorentzen/ai-job-search": {
     "name": "MadsLorentzen/ai-job-search",
@@ -134,10 +134,10 @@
     "url": "https://github.com/cloudflare/security-audit-skill",
     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "lang": "JavaScript",
-    "stars": "66,054",
-    "today_stars": "2,085 stars today",
+    "stars": "84,727",
+    "today_stars": "453 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-08"
+    "date": "2026-12-12"
   },
   "stablyai/orca": {
     "name": "stablyai/orca",
@@ -154,10 +154,10 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": "173,834",
-    "today_stars": "1,948 stars today",
+    "stars": "209,047",
+    "today_stars": "645 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-10-23"
+    "date": "2026-12-12"
   },
   "Comfy-Org/ComfyUI": {
     "name": "Comfy-Org/ComfyUI",
@@ -2124,10 +2124,10 @@
     "url": "https://github.com/hindsightai/hindsight",
     "desc": "Hindsight: Agent Memory That Learns",
     "lang": "Python",
-    "stars": "69,272",
-    "today_stars": "2,236 stars today",
+    "stars": "70,515",
+    "today_stars": "1,288 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "PurpleDoubleD/locally-uncensored": {
     "name": "PurpleDoubleD/locally-uncensored",
@@ -2142,12 +2142,12 @@
   "langbot-app/LangBot": {
     "name": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
-    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": "21,307",
-    "today_stars": "845 stars today",
+    "stars": "22,787",
+    "today_stars": "1,555 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "ethanplusai/sellbird": {
     "name": "ethanplusai/sellbird",
@@ -2164,20 +2164,20 @@
     "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
     "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
     "lang": "CSS",
-    "stars": "10,664",
-    "today_stars": "1,193 stars today",
+    "stars": "11,948",
+    "today_stars": "1,312 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "forcedotcom/sf-skills": {
     "name": "forcedotcom/sf-skills",
     "url": "https://github.com/forcedotcom/sf-skills",
     "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "lang": "Python",
-    "stars": "1,272",
-    "today_stars": "4 stars today",
+    "stars": "1,458",
+    "today_stars": "213 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "NousResearch/hermes-agent": {
     "name": "NousResearch/hermes-agent",
@@ -2194,29 +2194,69 @@
     "url": "https://github.com/zed-industries/gpui",
     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "lang": "Rust",
-    "stars": "4,187",
-    "today_stars": "918 stars today",
+    "stars": "5,205",
+    "today_stars": "1,078 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "koala73/worldmonitor": {
     "name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": "92,078",
-    "today_stars": "104 stars today",
+    "stars": "92,759",
+    "today_stars": "673 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "MiniMax-AI/minimax-code": {
     "name": "MiniMax-AI/minimax-code",
     "url": "https://github.com/MiniMax-AI/minimax-code",
     "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
     "lang": "TypeScript",
-    "stars": "2,853",
-    "today_stars": "200 stars today",
+    "stars": "3,255",
+    "today_stars": "413 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
+  },
+  "KKKKhazix/khazix-skills": {
+    "name": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "lang": "Python",
+    "stars": "23,381",
+    "today_stars": "175 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-12"
+  },
+  "MervinPraison/PraisonAI": {
+    "name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "lang": "Python",
+    "stars": "9,980",
+    "today_stars": "24 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-12"
+  },
+  "weave-os/router": {
+    "name": "weave-os/router",
+    "url": "https://github.com/weave-os/router",
+    "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "lang": "Go",
+    "stars": "5,907",
+    "today_stars": "93 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-12"
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "desc": "（无简介）",
+    "lang": "Lua",
+    "stars": "2,056",
+    "today_stars": "12 stars today",
+    "category": "其他",
+    "date": "2026-12-12"
   }
 }
