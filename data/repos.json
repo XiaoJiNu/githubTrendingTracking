@@ -24,8 +24,8 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "36,351",
-    "today_stars": "469 stars today",
+    "stars": "37,534",
+    "today_stars": "1,273 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -134,8 +134,8 @@
     "url": "https://github.com/cloudflare/security-audit-skill",
     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "lang": "JavaScript",
-    "stars": "84,727",
-    "today_stars": "453 stars today",
+    "stars": "85,957",
+    "today_stars": "1,418 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -154,8 +154,8 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": "209,047",
-    "today_stars": "645 stars today",
+    "stars": "210,130",
+    "today_stars": "1,110 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -682,12 +682,12 @@
   "CopilotKit/OpenBot": {
     "name": "CopilotKit/OpenBot",
     "url": "https://github.com/CopilotKit/OpenBot",
-    "desc": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+    "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
     "lang": "TypeScript",
-    "stars": "11,869",
-    "today_stars": "298 stars today",
+    "stars": "15,371",
+    "today_stars": "223 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-13"
+    "date": "2026-12-12"
   },
   "Donchitos/Claude-Code-Game-Studios": {
     "name": "Donchitos/Claude-Code-Game-Studios",
@@ -2142,10 +2142,10 @@
   "langbot-app/LangBot": {
     "name": "langbot-app/LangBot",
     "url": "https://github.com/langbot-app/LangBot",
-    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": "22,787",
-    "today_stars": "1,555 stars today",
+    "stars": "23,659",
+    "today_stars": "926 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -2184,18 +2184,18 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "269,974",
-    "today_stars": "376 stars today",
+    "stars": "270,917",
+    "today_stars": "336 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
     "url": "https://github.com/zed-industries/gpui",
     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "lang": "Rust",
-    "stars": "5,205",
-    "today_stars": "1,078 stars today",
+    "stars": "5,774",
+    "today_stars": "648 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -2204,8 +2204,8 @@
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": "92,759",
-    "today_stars": "673 stars today",
+    "stars": "93,297",
+    "today_stars": "608 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -2244,8 +2244,8 @@
     "url": "https://github.com/weave-os/router",
     "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
     "lang": "Go",
-    "stars": "5,907",
-    "today_stars": "93 stars today",
+    "stars": "6,185",
+    "today_stars": "293 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-12"
   },
@@ -2254,9 +2254,29 @@
     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
     "desc": "（无简介）",
     "lang": "Lua",
-    "stars": "2,056",
-    "today_stars": "12 stars today",
+    "stars": "2,157",
+    "today_stars": "108 stars today",
     "category": "其他",
+    "date": "2026-12-12"
+  },
+  "BaaRai/ARTEX": {
+    "name": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "lang": "Go",
+    "stars": "38,726",
+    "today_stars": "1,501 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-12"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": "9,353",
+    "today_stars": "1,638 stars today",
+    "category": "AI / 机器学习",
     "date": "2026-12-12"
   }
 }
