@@ -24,10 +24,10 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "37,534",
-    "today_stars": "1,273 stars today",
+    "stars": "38,514",
+    "today_stars": "1,067 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "name": "K-Dense-AI/scientific-agent-skills",
@@ -134,10 +134,10 @@
     "url": "https://github.com/cloudflare/security-audit-skill",
     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "lang": "JavaScript",
-    "stars": "85,957",
-    "today_stars": "1,418 stars today",
+    "stars": "86,705",
+    "today_stars": "835 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "stablyai/orca": {
     "name": "stablyai/orca",
@@ -154,10 +154,10 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": "210,130",
-    "today_stars": "1,110 stars today",
+    "stars": "211,371",
+    "today_stars": "1,323 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "Comfy-Org/ComfyUI": {
     "name": "Comfy-Org/ComfyUI",
@@ -254,10 +254,10 @@
     "url": "https://github.com/shiyu-coder/Kronos",
     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
     "lang": "Python",
-    "stars": "46,629",
-    "today_stars": "503 stars today",
+    "stars": "48,913",
+    "today_stars": "65 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-04"
+    "date": "2026-12-13"
   },
   "vllm-project/vllm": {
     "name": "vllm-project/vllm",
@@ -2184,10 +2184,10 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "270,917",
-    "today_stars": "336 stars today",
+    "stars": "271,424",
+    "today_stars": "579 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
@@ -2204,10 +2204,10 @@
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": "93,297",
-    "today_stars": "608 stars today",
+    "stars": "93,866",
+    "today_stars": "606 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "MiniMax-AI/minimax-code": {
     "name": "MiniMax-AI/minimax-code",
@@ -2234,10 +2234,10 @@
     "url": "https://github.com/MervinPraison/PraisonAI",
     "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
     "lang": "Python",
-    "stars": "9,980",
-    "today_stars": "24 stars today",
+    "stars": "10,175",
+    "today_stars": "27 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "weave-os/router": {
     "name": "weave-os/router",
@@ -2274,9 +2274,49 @@
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": "9,353",
-    "today_stars": "1,638 stars today",
+    "stars": "10,941",
+    "today_stars": "1,651 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
+  },
+  "KeygraphHQ/shannon": {
+    "name": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "lang": "TypeScript",
+    "stars": "53,153",
+    "today_stars": "78 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-13"
+  },
+  "AlexsJones/llmfit": {
+    "name": "AlexsJones/llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "lang": "Rust",
+    "stars": "40,027",
+    "today_stars": "193 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-13"
+  },
+  "antoniaci/blackbird": {
+    "name": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+    "lang": "Python",
+    "stars": "10,608",
+    "today_stars": "61 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-13"
+  },
+  "abhinavxd/libredesk": {
+    "name": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "lang": "Go",
+    "stars": "3,882",
+    "today_stars": "169 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-13"
   }
 }
