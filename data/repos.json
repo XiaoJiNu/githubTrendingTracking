@@ -24,10 +24,10 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "38,514",
-    "today_stars": "1,067 stars today",
+    "stars": "40,018",
+    "today_stars": "1,524 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "name": "K-Dense-AI/scientific-agent-skills",
@@ -1444,10 +1444,10 @@
     "url": "https://github.com/Alishahryar1/free-claude-code",
     "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
     "lang": "Python",
-    "stars": "77,542",
-    "today_stars": "397 stars today",
+    "stars": "79,744",
+    "today_stars": "500 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-14"
   },
   "ggml-org/llama.cpp": {
     "name": "ggml-org/llama.cpp",
@@ -2184,10 +2184,10 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "271,424",
-    "today_stars": "579 stars today",
+    "stars": "272,072",
+    "today_stars": "676 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
@@ -2274,30 +2274,30 @@
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": "10,941",
-    "today_stars": "1,651 stars today",
+    "stars": "14,476",
+    "today_stars": "3,388 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
     "name": "KeygraphHQ/shannon",
     "url": "https://github.com/KeygraphHQ/shannon",
     "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "lang": "TypeScript",
-    "stars": "53,153",
-    "today_stars": "78 stars today",
+    "stars": "53,861",
+    "today_stars": "672 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "AlexsJones/llmfit": {
     "name": "AlexsJones/llmfit",
     "url": "https://github.com/AlexsJones/llmfit",
     "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "lang": "Rust",
-    "stars": "40,027",
-    "today_stars": "193 stars today",
+    "stars": "40,600",
+    "today_stars": "553 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "antoniaci/blackbird": {
     "name": "antoniaci/blackbird",
@@ -2314,9 +2314,69 @@
     "url": "https://github.com/abhinavxd/libredesk",
     "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "lang": "Go",
-    "stars": "3,882",
-    "today_stars": "169 stars today",
+    "stars": "4,721",
+    "today_stars": "773 stars today",
     "category": "系统 / 底层",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
+  },
+  "heygen-com/hyperframes": {
+    "name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "lang": "TypeScript",
+    "stars": "103,148",
+    "today_stars": "2,731 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-14"
+  },
+  "horizon-rust/horizon": {
+    "name": "horizon-rust/horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "desc": "Minecraft 26.3 rewritten in Rust.",
+    "lang": "Rust",
+    "stars": "12,457",
+    "today_stars": "131 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-14"
+  },
+  "openai/skills": {
+    "name": "openai/skills",
+    "url": "https://github.com/openai/skills",
+    "desc": "Skills Catalog for Codex",
+    "lang": "Python",
+    "stars": "29,705",
+    "today_stars": "99 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-14"
+  },
+  "qbittorrent/qBittorrent": {
+    "name": "qbittorrent/qBittorrent",
+    "url": "https://github.com/qbittorrent/qBittorrent",
+    "desc": "qBittorrent BitTorrent client",
+    "lang": "C++",
+    "stars": "42,515",
+    "today_stars": "40 stars today",
+    "category": "开发工具",
+    "date": "2026-12-14"
+  },
+  "openai/openai-cookbook": {
+    "name": "openai/openai-cookbook",
+    "url": "https://github.com/openai/openai-cookbook",
+    "desc": "Examples and guides for using the OpenAI API",
+    "lang": "Jupyter Notebook",
+    "stars": "77,981",
+    "today_stars": "70 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-14"
+  },
+  "Genymobile/scrcpy": {
+    "name": "Genymobile/scrcpy",
+    "url": "https://github.com/Genymobile/scrcpy",
+    "desc": "Display and control your Android device",
+    "lang": "C",
+    "stars": "157,577",
+    "today_stars": "165 stars today",
+    "category": "移动开发",
+    "date": "2026-12-14"
   }
 }
