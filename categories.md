@@ -2,22 +2,26 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（158）
+## 🤖 AI / 机器学习（159）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-14](daily/2026-12-14.md) |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-16](daily/2026-12-16.md) |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Financial Mar… | [2026-12-16](daily/2026-12-16.md) |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-16](daily/2026-12-16.md) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-16](daily/2026-12-16.md) |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-16](daily/2026-12-16.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-16](daily/2026-12-16.md) |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护… | [2026-12-16](daily/2026-12-16.md) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-16](daily/2026-12-16.md) |
+| [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-16](daily/2026-12-16.md) |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod… | [2026-12-14](daily/2026-12-14.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-14](daily/2026-12-14.md) |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护… | [2026-12-14](daily/2026-12-14.md) |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It… | [2026-12-14](daily/2026-12-14.md) |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to find what run… | [2026-12-14](daily/2026-12-14.md) |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-14](daily/2026-12-14.md) |
 | [openai/skills](https://github.com/openai/skills) | Skills Catalog for Codex | [2026-12-14](daily/2026-12-14.md) |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Examples and guides for using the OpenAI API | [2026-12-14](daily/2026-12-14.md) |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with in… | [2026-12-13](daily/2026-12-13.md) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the… | [2026-12-13](daily/2026-12-13.md) |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Financial Mar… | [2026-12-13](daily/2026-12-13.md) |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST AP… | [2026-12-13](daily/2026-12-13.md) |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Private AI agents for highly regulated teams, and for anyone… | [2026-12-13](daily/2026-12-13.md) |
 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email i… | [2026-12-13](daily/2026-12-13.md) |
@@ -35,7 +39,6 @@
 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image… | [2026-12-10](daily/2026-12-10.md) |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe… | [2026-12-09](daily/2026-12-09.md) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | [2026-12-09](daily/2026-12-09.md) |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-09](daily/2026-12-09.md) |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Support… | [2026-12-09](daily/2026-12-09.md) |
 | [rancher/rancher](https://github.com/rancher/rancher) | Complete container management platform | [2026-12-09](daily/2026-12-09.md) |
 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | Sellbird (formerly Harvey): the open-source outreach platfor… | [2026-12-09](daily/2026-12-09.md) |
@@ -47,14 +50,12 @@
 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets, … | [2026-12-07](daily/2026-12-07.md) |
 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SSD caching … | [2026-12-07](daily/2026-12-07.md) |
 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install fo… | [2026-12-07](daily/2026-12-07.md) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-06](daily/2026-12-06.md) |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | [2026-12-06](daily/2026-12-06.md) |
 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | A guide on how to use the Figma MCP server | [2026-12-06](daily/2026-12-06.md) |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand de… | [2026-12-06](daily/2026-12-06.md) |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents: Towards Agentic Finance Research | [2026-12-05](daily/2026-12-05.md) |
 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | A lightweight, LXC-like container runtime for Android and Li… | [2026-12-05](daily/2026-12-05.md) |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:… | [2026-12-04](daily/2026-12-04.md) |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-04](daily/2026-12-04.md) |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch M… | [2026-12-04](daily/2026-12-04.md) |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that res… | [2026-12-04](daily/2026-12-04.md) |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in… | [2026-12-04](daily/2026-12-04.md) |
@@ -165,10 +166,11 @@
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 把任意 AI Agent 变成 AI 科学家：177 个验证过的技能 + 100+ 科学数据库 | [2026-10-15](daily/2026-10-15.md) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 独立审计 AI Agent：120 秒内回答「Agent 是否在做该做的事」 | [2026-10-15](daily/2026-10-15.md) |
 
-## 🛠 开发工具（15）
+## 🛠 开发工具（16）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-16](daily/2026-12-16.md) |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | qBittorrent BitTorrent client | [2026-12-14](daily/2026-12-14.md) |
 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | [2026-12-08](daily/2026-12-08.md) |
 | [prettier/prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | [2026-12-08](daily/2026-12-08.md) |
@@ -213,8 +215,8 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | [2026-12-16](daily/2026-12-16.md) |
 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single b… | [2026-12-14](daily/2026-12-14.md) |
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | [2026-12-14](daily/2026-12-14.md) |
 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Cross-platform Xcode replacement. Build and deploy iOS apps … | [2026-12-12](daily/2026-12-12.md) |
 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [2026-12-10](daily/2026-12-10.md) |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | [2026-12-08](daily/2026-12-08.md) |

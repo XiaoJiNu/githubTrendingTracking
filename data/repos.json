@@ -24,10 +24,10 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "40,018",
-    "today_stars": "1,524 stars today",
+    "stars": "41,063",
+    "today_stars": "970 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "name": "K-Dense-AI/scientific-agent-skills",
@@ -254,10 +254,10 @@
     "url": "https://github.com/shiyu-coder/Kronos",
     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
     "lang": "Python",
-    "stars": "48,913",
-    "today_stars": "65 stars today",
+    "stars": "49,401",
+    "today_stars": "109 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-13"
+    "date": "2026-12-16"
   },
   "vllm-project/vllm": {
     "name": "vllm-project/vllm",
@@ -584,10 +584,10 @@
     "url": "https://github.com/obra/superpowers",
     "desc": "An agentic skills framework & software development methodology that works.",
     "lang": "Shell",
-    "stars": "332,279",
-    "today_stars": "904 stars today",
+    "stars": "338,415",
+    "today_stars": "589 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-04"
+    "date": "2026-12-16"
   },
   "HKUDS/DeepTutor": {
     "name": "HKUDS/DeepTutor",
@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "340,762",
-    "today_stars": "1,125 stars today",
+    "stars": "348,103",
+    "today_stars": "904 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-06"
+    "date": "2026-12-16"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -1914,10 +1914,10 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "9,503",
-    "today_stars": "602 stars today",
+    "stars": "15,606",
+    "today_stars": "1,689 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2026-12-16"
   },
   "Infisical/infisical": {
     "name": "Infisical/infisical",
@@ -2184,10 +2184,10 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "272,072",
-    "today_stars": "676 stars today",
+    "stars": "272,899",
+    "today_stars": "671 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
@@ -2274,10 +2274,10 @@
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": "14,476",
-    "today_stars": "3,388 stars today",
+    "stars": "17,217",
+    "today_stars": "2,655 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "KeygraphHQ/shannon": {
     "name": "KeygraphHQ/shannon",
@@ -2324,20 +2324,20 @@
     "url": "https://github.com/heygen-com/hyperframes",
     "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "lang": "TypeScript",
-    "stars": "103,148",
-    "today_stars": "2,731 stars today",
+    "stars": "106,442",
+    "today_stars": "3,188 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "horizon-rust/horizon": {
     "name": "horizon-rust/horizon",
     "url": "https://github.com/horizon-rust/horizon",
     "desc": "Minecraft 26.3 rewritten in Rust.",
     "lang": "Rust",
-    "stars": "12,457",
-    "today_stars": "131 stars today",
+    "stars": "13,826",
+    "today_stars": "1,215 stars today",
     "category": "系统 / 底层",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "openai/skills": {
     "name": "openai/skills",
@@ -2378,5 +2378,25 @@
     "today_stars": "165 stars today",
     "category": "移动开发",
     "date": "2026-12-14"
+  },
+  "danieldaeschle/rusty-teams": {
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": "1,718",
+    "today_stars": "616 stars today",
+    "category": "开发工具",
+    "date": "2026-12-16"
+  },
+  "openai/plugins": {
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": "9,083",
+    "today_stars": "232 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-16"
   }
 }
