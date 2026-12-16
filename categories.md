@@ -2,7 +2,7 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（159）
+## 🤖 AI / 机器学习（164）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
@@ -15,6 +15,11 @@
 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护… | [2026-12-16](daily/2026-12-16.md) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-16](daily/2026-12-16.md) |
 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-16](daily/2026-12-16.md) |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-16](daily/2026-12-16.md) |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | An open-source IDE for C# and .NET, built with Avalonia, for… | [2026-12-16](daily/2026-12-16.md) |
+| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | （无简介） | [2026-12-16](daily/2026-12-16.md) |
+| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-16](daily/2026-12-16.md) |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-16](daily/2026-12-16.md) |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod… | [2026-12-14](daily/2026-12-14.md) |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It… | [2026-12-14](daily/2026-12-14.md) |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to find what run… | [2026-12-14](daily/2026-12-14.md) |
@@ -187,10 +192,11 @@
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alter… | [2026-10-27](daily/2026-10-27.md) |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, He… | [2026-10-26](daily/2026-10-26.md) |
 
-## 🌐 Web 开发（19）
+## 🌐 Web 开发（20）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | [2026-12-16](daily/2026-12-16.md) |
 | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-12-08](daily/2026-12-08.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-08](daily/2026-12-08.md) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont… | [2026-12-07](daily/2026-12-07.md) |

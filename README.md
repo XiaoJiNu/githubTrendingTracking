@@ -10,18 +10,18 @@
 <!-- LATEST:START -->
 ### 最新一期 · 2026-12-16
 
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — Minecraft 26.3 rewritten in Rust.
-- [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) — Kronos: A Foundation Model for the Language of Financial Markets
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.
+- [openai/plugins](https://github.com/openai/plugins) — OpenAI Plugins
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — A fast, native Microsoft Teams chat client.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — from vibe coding to agentic engineering - practice makes claude perfect
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
+- [Zaneris/passenger](https://github.com/Zaneris/passenger) — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — Minecraft 26.3 rewritten in Rust.
+- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — （无简介）
+- [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — Community maintained hardware plugin for vLLM on Huawei Ascend
 
-> 完整 Top 11 见 [当日日报](daily/2026-12-16.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 12 见 [当日日报](daily/2026-12-16.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）
