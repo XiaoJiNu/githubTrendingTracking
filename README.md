@@ -8,7 +8,7 @@
 - 🗂 分类索引：[`categories.md`](./categories.md) （按用途归类，找工具直接查这里）
 
 <!-- LATEST:START -->
-### 最新一期 · 2026-12-16
+### 最新一期 · 2026-12-17
 
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI Plugins
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — A fast, native Microsoft Teams chat client.
@@ -21,7 +21,7 @@
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — （无简介）
 - [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — Community maintained hardware plugin for vLLM on Huawei Ascend
 
-> 完整 Top 12 见 [当日日报](daily/2026-12-16.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 12 见 [当日日报](daily/2026-12-17.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）
