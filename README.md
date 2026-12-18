@@ -8,20 +8,20 @@
 - 🗂 分类索引：[`categories.md`](./categories.md) （按用途归类，找工具直接查这里）
 
 <!-- LATEST:START -->
-### 最新一期 · 2026-12-17
+### 最新一期 · 2026-12-18
 
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI Plugins
-- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — A fast, native Microsoft Teams chat client.
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — from vibe coding to agentic engineering - practice makes claude perfect
 - [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — from vibe coding to agentic engineering - practice makes claude perfect
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — Skills for the Gemini API, SDK and model/agent interactions
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — A fast, native Microsoft Teams chat client.
+- [gofiber/fiber](https://github.com/gofiber/fiber) — ⚡️ Express inspired web framework written in Go
+- [commaai/openpilot](https://github.com/commaai/openpilot) — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+- [Zaneris/passenger](https://github.com/Zaneris/passenger) — A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
-- [Zaneris/passenger](https://github.com/Zaneris/passenger) — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — Minecraft 26.3 rewritten in Rust.
-- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) — （无简介）
-- [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — Community maintained hardware plugin for vLLM on Huawei Ascend
 
-> 完整 Top 12 见 [当日日报](daily/2026-12-17.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 11 见 [当日日报](daily/2026-12-18.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）

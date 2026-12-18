@@ -2,22 +2,24 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（164）
+## 🤖 AI / 机器学习（166）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-17](daily/2026-12-17.md) |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-17](daily/2026-12-17.md) |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-18](daily/2026-12-18.md) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-18](daily/2026-12-18.md) |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-18](daily/2026-12-18.md) |
+| [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-18](daily/2026-12-18.md) |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-18](daily/2026-12-18.md) |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | A free, open-source IDE for C# and .NET on Windows, macOS an… | [2026-12-18](daily/2026-12-18.md) |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-18](daily/2026-12-18.md) |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-18](daily/2026-12-18.md) |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-18](daily/2026-12-18.md) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-17](daily/2026-12-17.md) |
-| [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-17](daily/2026-12-17.md) |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-17](daily/2026-12-17.md) |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | An open-source IDE for C# and .NET, built with Avalonia, for… | [2026-12-17](daily/2026-12-17.md) |
 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | （无简介） | [2026-12-17](daily/2026-12-17.md) |
 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-17](daily/2026-12-17.md) |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-17](daily/2026-12-17.md) |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-16](daily/2026-12-16.md) |
 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Financial Mar… | [2026-12-16](daily/2026-12-16.md) |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-16](daily/2026-12-16.md) |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-16](daily/2026-12-16.md) |
 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护… | [2026-12-16](daily/2026-12-16.md) |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod… | [2026-12-14](daily/2026-12-14.md) |
@@ -175,7 +177,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-17](daily/2026-12-17.md) |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-18](daily/2026-12-18.md) |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | qBittorrent BitTorrent client | [2026-12-14](daily/2026-12-14.md) |
 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | [2026-12-08](daily/2026-12-08.md) |
 | [prettier/prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | [2026-12-08](daily/2026-12-08.md) |
@@ -196,7 +198,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | [2026-12-17](daily/2026-12-17.md) |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | [2026-12-18](daily/2026-12-18.md) |
 | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-12-08](daily/2026-12-08.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-08](daily/2026-12-08.md) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont… | [2026-12-07](daily/2026-12-07.md) |
