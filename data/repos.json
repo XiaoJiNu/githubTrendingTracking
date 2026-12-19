@@ -304,10 +304,10 @@
     "url": "https://github.com/php/php-src",
     "desc": "The PHP Interpreter",
     "lang": "C",
-    "stars": "41,597",
-    "today_stars": "716 stars today",
+    "stars": "42,005",
+    "today_stars": "24 stars today",
     "category": "其他",
-    "date": "2026-10-24"
+    "date": "2026-12-19"
   },
   "fastapi/fastapi": {
     "name": "fastapi/fastapi",
@@ -584,10 +584,10 @@
     "url": "https://github.com/obra/superpowers",
     "desc": "An agentic skills framework & software development methodology that works.",
     "lang": "Shell",
-    "stars": "339,942",
-    "today_stars": "571 stars today",
+    "stars": "340,529",
+    "today_stars": "712 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "HKUDS/DeepTutor": {
     "name": "HKUDS/DeepTutor",
@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "351,143",
-    "today_stars": "1,347 stars today",
+    "stars": "352,255",
+    "today_stars": "1,243 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -2394,20 +2394,20 @@
     "url": "https://github.com/openai/plugins",
     "desc": "OpenAI Plugins",
     "lang": "JavaScript",
-    "stars": "11,525",
-    "today_stars": "1,248 stars today",
+    "stars": "12,083",
+    "today_stars": "1,136 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "shanraisshan/claude-code-best-practice": {
     "name": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": "72,788",
-    "today_stars": "1,265 stars today",
+    "stars": "73,733",
+    "today_stars": "1,184 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "Zaneris/passenger": {
     "name": "Zaneris/passenger",
@@ -2434,20 +2434,20 @@
     "url": "https://github.com/vllm-project/vllm-ascend",
     "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "lang": "Python",
-    "stars": "3,411",
-    "today_stars": "6 stars today",
+    "stars": "3,528",
+    "today_stars": "22 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-17"
+    "date": "2026-12-19"
   },
   "aquasecurity/trivy": {
     "name": "aquasecurity/trivy",
     "url": "https://github.com/aquasecurity/trivy",
     "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "lang": "Go",
-    "stars": "40,890",
-    "today_stars": "369 stars today",
+    "stars": "41,147",
+    "today_stars": "323 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "gofiber/fiber": {
     "name": "gofiber/fiber",
@@ -2464,19 +2464,59 @@
     "url": "https://github.com/google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
     "lang": "Python",
-    "stars": "6,159",
-    "today_stars": "265 stars today",
+    "stars": "6,667",
+    "today_stars": "718 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "commaai/openpilot": {
     "name": "commaai/openpilot",
     "url": "https://github.com/commaai/openpilot",
     "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "lang": "Python",
-    "stars": "65,495",
-    "today_stars": "218 stars today",
+    "stars": "65,899",
+    "today_stars": "719 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
+  },
+  "Leonxlnx/cinetic": {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": "4,256",
+    "today_stars": "677 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-19"
+  },
+  "unitycatalog/unitycatalog": {
+    "name": "unitycatalog/unitycatalog",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "desc": "Open, Multi-modal Catalog for Data & AI",
+    "lang": "Java",
+    "stars": "4,097",
+    "today_stars": "68 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-19"
+  },
+  "fastrepl/anarlog": {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": "10,673",
+    "today_stars": "24 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-19"
+  },
+  "NVIDIA/physicsnemo": {
+    "name": "NVIDIA/physicsnemo",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "lang": "Python",
+    "stars": "3,870",
+    "today_stars": "38 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-19"
   }
 }

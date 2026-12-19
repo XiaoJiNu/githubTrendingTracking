@@ -2,22 +2,26 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（166）
+## 🤖 AI / 机器学习（170）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-18](daily/2026-12-18.md) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-18](daily/2026-12-18.md) |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-19](daily/2026-12-19.md) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-19](daily/2026-12-19.md) |
+| [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-19](daily/2026-12-19.md) |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-19](daily/2026-12-19.md) |
+| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-19](daily/2026-12-19.md) |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-19](daily/2026-12-19.md) |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-19](daily/2026-12-19.md) |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-19](daily/2026-12-19.md) |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-19](daily/2026-12-19.md) |
+| [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, Multi-modal Catalog for Data & AI | [2026-12-19](daily/2026-12-19.md) |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-19](daily/2026-12-19.md) |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for researching, imp… | [2026-12-19](daily/2026-12-19.md) |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-18](daily/2026-12-18.md) |
-| [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-18](daily/2026-12-18.md) |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-18](daily/2026-12-18.md) |
 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | A free, open-source IDE for C# and .NET on Windows, macOS an… | [2026-12-18](daily/2026-12-18.md) |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-18](daily/2026-12-18.md) |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-18](daily/2026-12-18.md) |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-18](daily/2026-12-18.md) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-17](daily/2026-12-17.md) |
 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | （无简介） | [2026-12-17](daily/2026-12-17.md) |
-| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-17](daily/2026-12-17.md) |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding… | [2026-12-16](daily/2026-12-16.md) |
 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Financial Mar… | [2026-12-16](daily/2026-12-16.md) |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-16](daily/2026-12-16.md) |
@@ -268,6 +272,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [php/php-src](https://github.com/php/php-src) | The PHP Interpreter | [2026-12-19](daily/2026-12-19.md) |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | （无简介） | [2026-12-12](daily/2026-12-12.md) |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast… | [2026-12-08](daily/2026-12-08.md) |
 | [grafana/loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | [2026-12-08](daily/2026-12-08.md) |
@@ -286,6 +291,5 @@
 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | （无简介） | [2026-11-06](daily/2026-11-06.md) |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | [2026-11-02](daily/2026-11-02.md) |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.… | [2026-11-01](daily/2026-11-01.md) |
-| [php/php-src](https://github.com/php/php-src) | The PHP Interpreter | [2026-10-24](daily/2026-10-24.md) |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati… | [2026-10-24](daily/2026-10-24.md) |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to … | [2026-10-23](daily/2026-10-23.md) |
