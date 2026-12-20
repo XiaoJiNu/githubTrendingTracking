@@ -2,22 +2,29 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（170）
+## 🤖 AI / 机器学习（176）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, Codex, Curs… | [2026-12-20](daily/2026-12-20.md) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-20](daily/2026-12-20.md) |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-20](daily/2026-12-20.md) |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-20](daily/2026-12-20.md) |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-20](daily/2026-12-20.md) |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-20](daily/2026-12-20.md) |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for researching, imp… | [2026-12-20](daily/2026-12-20.md) |
+| [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception … | [2026-12-20](daily/2026-12-20.md) |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledge with one… | [2026-12-20](daily/2026-12-20.md) |
+| [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine for Metal, C… | [2026-12-20](daily/2026-12-20.md) |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets … | [2026-12-20](daily/2026-12-20.md) |
+| [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for tracking per… | [2026-12-20](daily/2026-12-20.md) |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | [2026-12-20](daily/2026-12-20.md) |
 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-19](daily/2026-12-19.md) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-19](daily/2026-12-19.md) |
 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-19](daily/2026-12-19.md) |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-19](daily/2026-12-19.md) |
 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-19](daily/2026-12-19.md) |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in co… | [2026-12-19](daily/2026-12-19.md) |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-19](daily/2026-12-19.md) |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-19](daily/2026-12-19.md) |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-19](daily/2026-12-19.md) |
 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, Multi-modal Catalog for Data & AI | [2026-12-19](daily/2026-12-19.md) |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-19](daily/2026-12-19.md) |
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for researching, imp… | [2026-12-19](daily/2026-12-19.md) |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-18](daily/2026-12-18.md) |
 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | A free, open-source IDE for C# and .NET on Windows, macOS an… | [2026-12-18](daily/2026-12-18.md) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat… | [2026-12-17](daily/2026-12-17.md) |
@@ -172,15 +179,15 @@
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | [2026-10-21](daily/2026-10-21.md) |
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | A complete AI agency at your fingertips - From frontend wiza… | [2026-10-21](daily/2026-10-21.md) |
 | [wshobson/agents](https://github.com/wshobson/agents) | Multi-harness agentic plugin marketplace for Claude Code, Co… | [2026-10-21](daily/2026-10-21.md) |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | AAS Core is the local, agent-first control plane for complet… | [2026-10-21](daily/2026-10-21.md) |
 | [morluto/rea](https://github.com/morluto/rea) | 用 Agent 逆向一切：从应用行为到原生二进制 | [2026-10-15](daily/2026-10-15.md) |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 把任意 AI Agent 变成 AI 科学家：177 个验证过的技能 + 100+ 科学数据库 | [2026-10-15](daily/2026-10-15.md) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 独立审计 AI Agent：120 秒内回答「Agent 是否在做该做的事」 | [2026-10-15](daily/2026-10-15.md) |
 
-## 🛠 开发工具（16）
+## 🛠 开发工具（17）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solu… | [2026-12-20](daily/2026-12-20.md) |
 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-18](daily/2026-12-18.md) |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | qBittorrent BitTorrent client | [2026-12-14](daily/2026-12-14.md) |
 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | [2026-12-08](daily/2026-12-08.md) |
