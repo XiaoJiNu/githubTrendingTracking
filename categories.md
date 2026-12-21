@@ -2,20 +2,24 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（176）
+## 🤖 AI / 机器学习（178）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, Codex, Curs… | [2026-12-20](daily/2026-12-20.md) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, Codex, Curs… | [2026-12-21](daily/2026-12-21.md) |
+| [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive security skills… | [2026-12-21](daily/2026-12-21.md) |
+| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI: the Agent-User Interaction Protocol. Bring Agents int… | [2026-12-21](daily/2026-12-21.md) |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-21](daily/2026-12-21.md) |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-21](daily/2026-12-21.md) |
+| [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception … | [2026-12-21](daily/2026-12-21.md) |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledge with one… | [2026-12-21](daily/2026-12-21.md) |
+| [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine for Metal, C… | [2026-12-21](daily/2026-12-21.md) |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in Rust, built… | [2026-12-21](daily/2026-12-21.md) |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness | [2026-12-21](daily/2026-12-21.md) |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-20](daily/2026-12-20.md) |
 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | [2026-12-20](daily/2026-12-20.md) |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it… | [2026-12-20](daily/2026-12-20.md) |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-20](daily/2026-12-20.md) |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-20](daily/2026-12-20.md) |
 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for researching, imp… | [2026-12-20](daily/2026-12-20.md) |
-| [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception … | [2026-12-20](daily/2026-12-20.md) |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledge with one… | [2026-12-20](daily/2026-12-20.md) |
-| [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine for Metal, C… | [2026-12-20](daily/2026-12-20.md) |
 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets … | [2026-12-20](daily/2026-12-20.md) |
 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for tracking per… | [2026-12-20](daily/2026-12-20.md) |
 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | [2026-12-20](daily/2026-12-20.md) |
@@ -93,7 +97,6 @@
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-11-18](daily/2026-11-18.md) |
 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | The workspace to stay in the loop and on top of agents - sha… | [2026-11-18](daily/2026-11-18.md) |
 | [dream-num/univer](https://github.com/dream-num/univer) | Build your own AI office with Univer Office SDK. Bring editi… | [2026-11-18](daily/2026-11-18.md) |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI: the Agent-User Interaction Protocol. Bring Agents int… | [2026-11-18](daily/2026-11-18.md) |
 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate… | [2026-11-18](daily/2026-11-18.md) |
 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a… | [2026-11-17](daily/2026-11-17.md) |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best p… | [2026-11-16](daily/2026-11-16.md) |
@@ -165,7 +168,6 @@
 | [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | OpenShell is the safe, private runtime for autonomous AI age… | [2026-10-25](daily/2026-10-25.md) |
 | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Official, AWS-supported MCP servers, skills, and plugins to … | [2026-10-25](daily/2026-10-25.md) |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini dire… | [2026-10-25](daily/2026-10-25.md) |
-| [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive security skills… | [2026-10-24](daily/2026-10-24.md) |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and … | [2026-10-23](daily/2026-10-23.md) |
 | [supabase/supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedi… | [2026-10-23](daily/2026-10-23.md) |
 | [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL) | Minecraft 启动器 Plain Craft Launcher（PCL）。 | [2026-10-23](daily/2026-10-23.md) |
@@ -187,7 +189,8 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solu… | [2026-12-20](daily/2026-12-20.md) |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alter… | [2026-12-21](daily/2026-12-21.md) |
+| [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solu… | [2026-12-21](daily/2026-12-21.md) |
 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-18](daily/2026-12-18.md) |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | qBittorrent BitTorrent client | [2026-12-14](daily/2026-12-14.md) |
 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | [2026-12-08](daily/2026-12-08.md) |
@@ -202,7 +205,6 @@
 | [github/spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with SDD or any other proc… | [2026-11-05](daily/2026-11-05.md) |
 | [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) | This repository started out as a learning in public project … | [2026-11-05](daily/2026-11-05.md) |
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansibl… | [2026-11-01](daily/2026-11-01.md) |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alter… | [2026-10-27](daily/2026-10-27.md) |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, He… | [2026-10-26](daily/2026-10-26.md) |
 
 ## 🌐 Web 开发（20）
@@ -275,10 +277,11 @@
 | --- | --- | --- |
 | [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术… | [2026-10-25](daily/2026-10-25.md) |
 
-## 📦 其他（21）
+## 📦 其他（22）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [google-research/harness2](https://github.com/google-research/harness2) | （无简介） | [2026-12-21](daily/2026-12-21.md) |
 | [php/php-src](https://github.com/php/php-src) | The PHP Interpreter | [2026-12-19](daily/2026-12-19.md) |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | （无简介） | [2026-12-12](daily/2026-12-12.md) |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast… | [2026-12-08](daily/2026-12-08.md) |

@@ -14,10 +14,10 @@
     "url": "https://github.com/debpalash/VoiceStudio",
     "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "lang": "Python",
-    "stars": "89,761",
-    "today_stars": "2,297 stars today",
+    "stars": "131,935",
+    "today_stars": "659 stars today",
     "category": "开发工具",
-    "date": "2026-10-27"
+    "date": "2026-12-21"
   },
   "mksglu/context-mode": {
     "name": "mksglu/context-mode",
@@ -244,10 +244,10 @@
     "url": "https://github.com/sickn33/agentic-awesome-skills",
     "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "lang": "Python",
-    "stars": "52,269",
-    "today_stars": "91 stars today",
+    "stars": "52,997",
+    "today_stars": "613 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "shiyu-coder/Kronos": {
     "name": "shiyu-coder/Kronos",
@@ -364,10 +364,10 @@
     "url": "https://github.com/SnailSploit/Claude-Red",
     "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
     "lang": "Python",
-    "stars": "8,610",
-    "today_stars": "226 stars today",
+    "stars": "13,107",
+    "today_stars": "188 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-10-24"
+    "date": "2026-12-21"
   },
   "OpenBMB/VoxCPM": {
     "name": "OpenBMB/VoxCPM",
@@ -1554,10 +1554,10 @@
     "url": "https://github.com/ag-ui-protocol/ag-ui",
     "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
     "lang": "TypeScript",
-    "stars": "20,187",
-    "today_stars": "1,445 stars today",
+    "stars": "23,511",
+    "today_stars": "57 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-18"
+    "date": "2026-12-21"
   },
   "JuliusBrussee/caveman": {
     "name": "JuliusBrussee/caveman",
@@ -2484,10 +2484,10 @@
     "url": "https://github.com/Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": "5,595",
-    "today_stars": "1,319 stars today",
+    "stars": "7,441",
+    "today_stars": "1,369 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "unitycatalog/unitycatalog": {
     "name": "unitycatalog/unitycatalog",
@@ -2504,10 +2504,10 @@
     "url": "https://github.com/fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "lang": "Rust",
-    "stars": "11,194",
-    "today_stars": "595 stars today",
+    "stars": "11,991",
+    "today_stars": "533 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "NVIDIA/physicsnemo": {
     "name": "NVIDIA/physicsnemo",
@@ -2524,30 +2524,30 @@
     "url": "https://github.com/google/GNM",
     "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "lang": "Python",
-    "stars": "3,188",
-    "today_stars": "351 stars today",
+    "stars": "4,785",
+    "today_stars": "1,240 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "HiveForensics-AI/knolo-core": {
     "name": "HiveForensics-AI/knolo-core",
     "url": "https://github.com/HiveForensics-AI/knolo-core",
     "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
     "lang": "JavaScript",
-    "stars": "525",
-    "today_stars": "21 stars today",
+    "stars": "967",
+    "today_stars": "327 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "antirez/ds4": {
     "name": "antirez/ds4",
     "url": "https://github.com/antirez/ds4",
     "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
     "lang": "C",
-    "stars": "24,905",
-    "today_stars": "77 stars today",
+    "stars": "25,130",
+    "today_stars": "202 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "0x4m4/hexstrike-ai": {
     "name": "0x4m4/hexstrike-ai",
@@ -2574,10 +2574,10 @@
     "url": "https://github.com/immich-app/immich",
     "desc": "High performance self-hosted photo and video management solution.",
     "lang": "TypeScript",
-    "stars": "122,441",
-    "today_stars": "165 stars today",
+    "stars": "123,172",
+    "today_stars": "682 stars today",
     "category": "开发工具",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "HKUDS/Vibe-Trading": {
     "name": "HKUDS/Vibe-Trading",
@@ -2588,5 +2588,35 @@
     "today_stars": "78 stars today",
     "category": "AI / 机器学习",
     "date": "2026-12-20"
+  },
+  "1jehuang/jcode": {
+    "name": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "lang": "Rust",
+    "stars": "23,197",
+    "today_stars": "180 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-21"
+  },
+  "google-research/harness2": {
+    "name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "desc": "（无简介）",
+    "lang": "Python",
+    "stars": "31,211",
+    "today_stars": "352 stars today",
+    "category": "其他",
+    "date": "2026-12-21"
+  },
+  "openhackai/OpenHack": {
+    "name": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "lang": "TypeScript",
+    "stars": "3,237",
+    "today_stars": "511 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-21"
   }
 }
