@@ -2,25 +2,31 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（182）
+## 🤖 AI / 机器学习（186）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,899+ reusable AI agent skills for Claude Code, Codex, Curs… | [2026-12-22](daily/2026-12-22.md) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,913+ reusable AI agent skills for Claude Code, Codex, Curs… | [2026-12-23](daily/2026-12-23.md) |
+| [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | [2026-12-23](daily/2026-12-23.md) |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-12-23](daily/2026-12-23.md) |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-23](daily/2026-12-23.md) |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-23](daily/2026-12-23.md) |
+| [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception … | [2026-12-23](daily/2026-12-23.md) |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | [2026-12-23](daily/2026-12-23.md) |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in Rust, built… | [2026-12-23](daily/2026-12-23.md) |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness | [2026-12-23](daily/2026-12-23.md) |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | [2026-12-23](daily/2026-12-23.md) |
+| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designed to addre… | [2026-12-23](daily/2026-12-23.md) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | Agent skills for designers and builders using Codex, Claude,… | [2026-12-23](daily/2026-12-23.md) |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use agent and … | [2026-12-23](daily/2026-12-23.md) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building p… | [2026-12-23](daily/2026-12-23.md) |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI, coding a… | [2026-12-23](daily/2026-12-23.md) |
+| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI motion agent, a library of 43+ crafted transitions, a ski… | [2026-12-23](daily/2026-12-23.md) |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, i… | [2026-12-22](daily/2026-12-22.md) |
 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Get production-ready images, video, audio, and 3D from any A… | [2026-12-22](daily/2026-12-22.md) |
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere… | [2026-12-22](daily/2026-12-22.md) |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed… | [2026-12-22](daily/2026-12-22.md) |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-22](daily/2026-12-22.md) |
-| [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception … | [2026-12-22](daily/2026-12-22.md) |
 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledge with one… | [2026-12-22](daily/2026-12-22.md) |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | [2026-12-22](daily/2026-12-22.md) |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in Rust, built… | [2026-12-22](daily/2026-12-22.md) |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness | [2026-12-22](daily/2026-12-22.md) |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | [2026-12-22](daily/2026-12-22.md) |
 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine L… | [2026-12-22](daily/2026-12-22.md) |
-| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designed to addre… | [2026-12-22](daily/2026-12-22.md) |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | Agent skills for designers and builders using Codex, Claude,… | [2026-12-22](daily/2026-12-22.md) |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive security skills… | [2026-12-21](daily/2026-12-21.md) |
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI: the Agent-User Interaction Protocol. Bring Agents int… | [2026-12-21](daily/2026-12-21.md) |
 | [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine for Metal, C… | [2026-12-21](daily/2026-12-21.md) |
@@ -100,7 +106,6 @@
 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including Auth, Dat… | [2026-11-19](daily/2026-11-19.md) |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabi… | [2026-11-19](daily/2026-11-19.md) |
 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers. | [2026-11-19](daily/2026-11-19.md) |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-11-18](daily/2026-11-18.md) |
 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | The workspace to stay in the loop and on top of agents - sha… | [2026-11-18](daily/2026-11-18.md) |
 | [dream-num/univer](https://github.com/dream-num/univer) | Build your own AI office with Univer Office SDK. Bring editi… | [2026-11-18](daily/2026-11-18.md) |
 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate… | [2026-11-18](daily/2026-11-18.md) |
@@ -121,7 +126,6 @@
 | [shadcn/improve](https://github.com/shadcn/improve) | Use your most capable model to audit your codebase and write… | [2026-11-12](daily/2026-11-12.md) |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | [2026-11-11](daily/2026-11-11.md) |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | Garry's Opinionated OpenClaw/Hermes Agent Brain | [2026-11-10](daily/2026-11-10.md) |
-| [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | [2026-11-08](daily/2026-11-08.md) |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | [2026-11-08](daily/2026-11-08.md) |
 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU … | [2026-11-08](daily/2026-11-08.md) |
 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Auto Ontology is a Python framework for building semantic, g… | [2026-11-07](daily/2026-11-07.md) |
@@ -189,10 +193,11 @@
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 把任意 AI Agent 变成 AI 科学家：177 个验证过的技能 + 100+ 科学数据库 | [2026-10-15](daily/2026-10-15.md) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 独立审计 AI Agent：120 秒内回答「Agent 是否在做该做的事」 | [2026-10-15](daily/2026-10-15.md) |
 
-## 🛠 开发工具（17）
+## 🛠 开发工具（18）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a… | [2026-12-23](daily/2026-12-23.md) |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alter… | [2026-12-22](daily/2026-12-22.md) |
 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solu… | [2026-12-21](daily/2026-12-21.md) |
 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | [2026-12-18](daily/2026-12-18.md) |
@@ -211,10 +216,12 @@
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansibl… | [2026-11-01](daily/2026-11-01.md) |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, He… | [2026-10-26](daily/2026-10-26.md) |
 
-## 🌐 Web 开发（20）
+## 🌐 Web 开发（22）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | The most popular HTML, CSS, and JavaScript framework for dev… | [2026-12-23](daily/2026-12-23.md) |
+| [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast! | [2026-12-23](daily/2026-12-23.md) |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | [2026-12-18](daily/2026-12-18.md) |
 | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-12-08](daily/2026-12-08.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-08](daily/2026-12-08.md) |
@@ -286,7 +293,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [google-research/harness2](https://github.com/google-research/harness2) | （无简介） | [2026-12-21](daily/2026-12-21.md) |
+| [google-research/harness2](https://github.com/google-research/harness2) | （无简介） | [2026-12-23](daily/2026-12-23.md) |
 | [php/php-src](https://github.com/php/php-src) | The PHP Interpreter | [2026-12-19](daily/2026-12-19.md) |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | （无简介） | [2026-12-12](daily/2026-12-12.md) |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast… | [2026-12-08](daily/2026-12-08.md) |
