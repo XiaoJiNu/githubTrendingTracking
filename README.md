@@ -8,20 +8,20 @@
 - 🗂 分类索引：[`categories.md`](./categories.md) （按用途归类，找工具直接查这里）
 
 <!-- LATEST:START -->
-### 最新一期 · 2026-12-23
+### 最新一期 · 2026-12-24
 
-- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-- [google/GNM](https://github.com/google/GNM) — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-- [google/skills](https://github.com/google/skills) — Agent Skills for Google products and technologies
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — "Vibe-Trading: Your Personal Trading Agent"
-- [NVIDIA/garak](https://github.com/NVIDIA/garak) — the LLM vulnerability scanner
-- [google-research/harness2](https://github.com/google-research/harness2) — （无简介）
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — The #1 Open Source Pentest Harness
+- [mlflow/mlflow](https://github.com/mlflow/mlflow) — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+- [pydantic/pydantic](https://github.com/pydantic/pydantic) — Data validation using Python type hints
+- [apache/kafka](https://github.com/apache/kafka) — Apache Kafka - A distributed event streaming platform
+- [solidjs/solid](https://github.com/solidjs/solid) — A declarative, efficient, and flexible JavaScript library for building user interfaces.
+- [sveltejs/svelte](https://github.com/sveltejs/svelte) — web development for the rest of us
+- [golang/go](https://github.com/golang/go) — The Go programming language
+- [dmlc/xgboost](https://github.com/dmlc/xgboost) — Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [electron/electron](https://github.com/electron/electron) — Build cross-platform desktop apps with JavaScript, HTML, and CSS
 
-> 完整 Top 20 见 [当日日报](daily/2026-12-23.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 20 见 [当日日报](daily/2026-12-24.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）

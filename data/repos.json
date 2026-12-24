@@ -264,10 +264,10 @@
     "url": "https://github.com/vllm-project/vllm",
     "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "lang": "Python",
-    "stars": "94,984",
-    "today_stars": "441 stars today",
+    "stars": "99,469",
+    "today_stars": "55 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-10-22"
+    "date": "2026-12-24"
   },
   "supabase/supabase": {
     "name": "supabase/supabase",
@@ -644,10 +644,10 @@
     "url": "https://github.com/ruvnet/RuView",
     "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "lang": "Rust",
-    "stars": "103,697",
-    "today_stars": "172 stars today",
+    "stars": "110,215",
+    "today_stars": "649 stars today",
     "category": "开发工具",
-    "date": "2026-11-10"
+    "date": "2026-12-24"
   },
   "xiaolai/the-craft-of-selfteaching": {
     "name": "xiaolai/the-craft-of-selfteaching",
@@ -1674,10 +1674,10 @@
     "url": "https://github.com/sveltejs/svelte",
     "desc": "web development for the rest of us",
     "lang": "JavaScript",
-    "stars": "89,715",
-    "today_stars": "692 stars today",
+    "stars": "90,283",
+    "today_stars": "24 stars today",
     "category": "Web 开发",
-    "date": "2026-11-19"
+    "date": "2026-12-24"
   },
   "kajisho5/ffmpeg-skill": {
     "name": "kajisho5/ffmpeg-skill",
@@ -1734,10 +1734,10 @@
     "url": "https://github.com/appwrite/appwrite",
     "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
     "lang": "TypeScript",
-    "stars": "58,342",
-    "today_stars": "232 stars today",
+    "stars": "59,295",
+    "today_stars": "34 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-19"
+    "date": "2026-12-24"
   },
   "openvinotoolkit/openvino": {
     "name": "openvinotoolkit/openvino",
@@ -1754,20 +1754,20 @@
     "url": "https://github.com/n8n-io/n8n",
     "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "lang": "TypeScript",
-    "stars": "211,289",
-    "today_stars": "325 stars today",
+    "stars": "215,251",
+    "today_stars": "139 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-19"
+    "date": "2026-12-24"
   },
   "solidjs/solid": {
     "name": "solidjs/solid",
     "url": "https://github.com/solidjs/solid",
     "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
     "lang": "TypeScript",
-    "stars": "36,705",
-    "today_stars": "40 stars today",
+    "stars": "37,245",
+    "today_stars": "1 star today",
     "category": "Web 开发",
-    "date": "2026-11-19"
+    "date": "2026-12-24"
   },
   "punkpeye/awesome-mcp-servers": {
     "name": "punkpeye/awesome-mcp-servers",
@@ -2674,10 +2674,10 @@
     "url": "https://github.com/NVIDIA/NOCA",
     "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "lang": "Python",
-    "stars": "9,517",
-    "today_stars": "2,518 stars today",
+    "stars": "11,462",
+    "today_stars": "2,957 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "twbs/bootstrap": {
     "name": "twbs/bootstrap",
@@ -2694,20 +2694,20 @@
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "lang": "Python",
-    "stars": "167,663",
-    "today_stars": "432 stars today",
+    "stars": "168,874",
+    "today_stars": "1,249 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "earendil-works/pi": {
     "name": "earendil-works/pi",
     "url": "https://github.com/earendil-works/pi",
     "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "lang": "TypeScript",
-    "stars": "128,676",
-    "today_stars": "321 stars today",
+    "stars": "129,085",
+    "today_stars": "526 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "Jakubantalik/transitions.dev": {
     "name": "Jakubantalik/transitions.dev",
@@ -2738,5 +2738,115 @@
     "today_stars": "417 stars today",
     "category": "开发工具",
     "date": "2026-12-23"
+  },
+  "mlflow/mlflow": {
+    "name": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "stars": "29,787",
+    "today_stars": "14 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-24"
+  },
+  "pydantic/pydantic": {
+    "name": "pydantic/pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "desc": "Data validation using Python type hints",
+    "lang": "Python",
+    "stars": "30,300",
+    "today_stars": "34 stars today",
+    "category": "其他",
+    "date": "2026-12-24"
+  },
+  "apache/kafka": {
+    "name": "apache/kafka",
+    "url": "https://github.com/apache/kafka",
+    "desc": "Apache Kafka - A distributed event streaming platform",
+    "lang": "Java",
+    "stars": "34,501",
+    "today_stars": "17 stars today",
+    "category": "其他",
+    "date": "2026-12-24"
+  },
+  "golang/go": {
+    "name": "golang/go",
+    "url": "https://github.com/golang/go",
+    "desc": "The Go programming language",
+    "lang": "Go",
+    "stars": "138,446",
+    "today_stars": "45 stars today",
+    "category": "其他",
+    "date": "2026-12-24"
+  },
+  "dmlc/xgboost": {
+    "name": "dmlc/xgboost",
+    "url": "https://github.com/dmlc/xgboost",
+    "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "lang": "C++",
+    "stars": "29,208",
+    "today_stars": "5 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-24"
+  },
+  "electron/electron": {
+    "name": "electron/electron",
+    "url": "https://github.com/electron/electron",
+    "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "lang": "C++",
+    "stars": "124,574",
+    "today_stars": "17 stars today",
+    "category": "Web 开发",
+    "date": "2026-12-24"
+  },
+  "eslint/eslint": {
+    "name": "eslint/eslint",
+    "url": "https://github.com/eslint/eslint",
+    "desc": "Find and fix problems in your JavaScript code.",
+    "lang": "JavaScript",
+    "stars": "27,796",
+    "today_stars": "4 stars today",
+    "category": "Web 开发",
+    "date": "2026-12-24"
+  },
+  "gohugoio/hugo": {
+    "name": "gohugoio/hugo",
+    "url": "https://github.com/gohugoio/hugo",
+    "desc": "The world’s fastest framework for building websites.",
+    "lang": "Go",
+    "stars": "90,980",
+    "today_stars": "14 stars today",
+    "category": "Web 开发",
+    "date": "2026-12-24"
+  },
+  "mongodb/mongo": {
+    "name": "mongodb/mongo",
+    "url": "https://github.com/mongodb/mongo",
+    "desc": "The MongoDB Database",
+    "lang": "C++",
+    "stars": "28,820",
+    "today_stars": "7 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-24"
+  },
+  "keycloak/keycloak": {
+    "name": "keycloak/keycloak",
+    "url": "https://github.com/keycloak/keycloak",
+    "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+    "lang": "Java",
+    "stars": "38,673",
+    "today_stars": "23 stars today",
+    "category": "开发工具",
+    "date": "2026-12-24"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": "8,975",
+    "today_stars": "851 stars today",
+    "category": "开发工具",
+    "date": "2026-12-24"
   }
 }
