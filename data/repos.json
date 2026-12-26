@@ -714,10 +714,10 @@
     "url": "https://github.com/pingdotgg/t3code",
     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "lang": "TypeScript",
-    "stars": "111,352",
-    "today_stars": "1,051 stars today",
+    "stars": "112,551",
+    "today_stars": "1,281 stars today",
     "category": "Web 开发",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "anthropics/skills": {
     "name": "anthropics/skills",
@@ -1464,10 +1464,10 @@
     "url": "https://github.com/alibaba/open-code-review",
     "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "lang": "Go",
-    "stars": "60,973",
-    "today_stars": "444 stars today",
+    "stars": "61,371",
+    "today_stars": "469 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "backnotprop/plannotator": {
     "name": "backnotprop/plannotator",
@@ -1874,10 +1874,10 @@
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": "21,151",
-    "today_stars": "1,182 stars today",
+    "stars": "26,217",
+    "today_stars": "354 stars today",
     "category": "Web 开发",
-    "date": "2026-12-08"
+    "date": "2026-12-26"
   },
   "andrewyng/openworker": {
     "name": "andrewyng/openworker",
@@ -2694,10 +2694,10 @@
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "lang": "Python",
-    "stars": "170,625",
-    "today_stars": "1,251 stars today",
+    "stars": "172,047",
+    "today_stars": "1,962 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "earendil-works/pi": {
     "name": "earendil-works/pi",
@@ -2744,10 +2744,10 @@
     "url": "https://github.com/mlflow/mlflow",
     "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "lang": "Python",
-    "stars": "29,787",
-    "today_stars": "14 stars today",
+    "stars": "30,400",
+    "today_stars": "69 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-24"
+    "date": "2026-12-26"
   },
   "pydantic/pydantic": {
     "name": "pydantic/pydantic",
@@ -2844,20 +2844,20 @@
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "lang": "Python",
-    "stars": "10,487",
-    "today_stars": "986 stars today",
+    "stars": "11,874",
+    "today_stars": "1,504 stars today",
     "category": "开发工具",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "google-gemini/demolab": {
     "name": "google-gemini/demolab",
     "url": "https://github.com/google-gemini/demolab",
     "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "lang": "JavaScript",
-    "stars": "9,633",
-    "today_stars": "560 stars today",
+    "stars": "10,344",
+    "today_stars": "870 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "f/prompts.chat": {
     "name": "f/prompts.chat",
@@ -2874,10 +2874,10 @@
     "url": "https://github.com/BerriAI/litellm",
     "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
     "lang": "Python",
-    "stars": "65,859",
-    "today_stars": "75 stars today",
+    "stars": "66,111",
+    "today_stars": "271 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "anthropics/sandbox-runtime": {
     "name": "anthropics/sandbox-runtime",
@@ -2894,10 +2894,10 @@
     "url": "https://github.com/pydantic/monty",
     "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
     "lang": "Rust",
-    "stars": "9,952",
-    "today_stars": "118 stars today",
+    "stars": "10,309",
+    "today_stars": "294 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "x119/OpenIHU": {
     "name": "x119/OpenIHU",
@@ -2908,5 +2908,55 @@
     "today_stars": "37 stars today",
     "category": "其他",
     "date": "2026-12-25"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "name": "ccch1mneyyy/dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "lang": "Dart",
+    "stars": "78,376",
+    "today_stars": "2,375 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-26"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "name": "Gamer92000/echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "stars": "3,849",
+    "today_stars": "281 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-26"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "name": "ccch1mneyyy/dsh-TUI",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "lang": "TypeScript",
+    "stars": "9,741",
+    "today_stars": "83 stars today",
+    "category": "Web 开发",
+    "date": "2026-12-26"
+  },
+  "armanlife/arman-vpn-client": {
+    "name": "armanlife/arman-vpn-client",
+    "url": "https://github.com/armanlife/arman-vpn-client",
+    "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "lang": "Go",
+    "stars": "2,604",
+    "today_stars": "340 stars today",
+    "category": "开发工具",
+    "date": "2026-12-26"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "stars": "7,554",
+    "today_stars": "142 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-26"
   }
 }
