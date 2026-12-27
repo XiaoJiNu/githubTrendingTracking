@@ -2,21 +2,25 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（194）
+## 🤖 AI / 机器学习（197）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-12-26](daily/2026-12-26.md) |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building p… | [2026-12-26](daily/2026-12-26.md) |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings … | [2026-12-27](daily/2026-12-27.md) |
+| [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and a… | [2026-12-27](daily/2026-12-27.md) |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-12-27](daily/2026-12-27.md) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building p… | [2026-12-27](daily/2026-12-27.md) |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-27](daily/2026-12-27.md) |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-27](daily/2026-12-27.md) |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, … | [2026-12-27](daily/2026-12-27.md) |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-27](daily/2026-12-27.md) |
+| [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent | [2026-12-27](daily/2026-12-27.md) |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, an… | [2026-12-26](daily/2026-12-26.md) |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-26](daily/2026-12-26.md) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. C… | [2026-12-26](daily/2026-12-26.md) |
 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code written b… | [2026-12-26](daily/2026-12-26.md) |
 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen… | [2026-12-26](daily/2026-12-26.md) |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-26](daily/2026-12-26.md) |
 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription… | [2026-12-25](daily/2026-12-25.md) |
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | [2026-12-25](daily/2026-12-25.md) |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings … | [2026-12-25](daily/2026-12-25.md) |
 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | [2026-12-25](daily/2026-12-25.md) |
 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private meetings. Bo… | [2026-12-25](daily/2026-12-25.md) |
 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use agent and … | [2026-12-25](daily/2026-12-25.md) |
@@ -131,7 +135,6 @@
 | [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) | A WiFi security auditing software | [2026-11-15](daily/2026-11-15.md) |
 | [openai/codex-security](https://github.com/openai/codex-security) | OpenAI's Codex Security CLI and TypeScript SDK for finding, … | [2026-11-14](daily/2026-11-14.md) |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale's data plane, without Tailsc… | [2026-11-14](daily/2026-11-14.md) |
-| [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and a… | [2026-11-13](daily/2026-11-13.md) |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | [2026-11-13](daily/2026-11-13.md) |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | [2026-11-12](daily/2026-11-12.md) |
 | [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | Configure and automate Home Assistant with Claude, ChatGPT, … | [2026-11-12](daily/2026-11-12.md) |
@@ -201,11 +204,13 @@
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 把任意 AI Agent 变成 AI 科学家：177 个验证过的技能 + 100+ 科学数据库 | [2026-10-15](daily/2026-10-15.md) |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 独立审计 AI Agent：120 秒内回答「Agent 是否在做该做的事」 | [2026-10-15](daily/2026-10-15.md) |
 
-## 🛠 开发工具（21）
+## 🛠 开发工具（23）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works … | [2026-12-26](daily/2026-12-26.md) |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works … | [2026-12-27](daily/2026-12-27.md) |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills … | [2026-12-27](daily/2026-12-27.md) |
+| [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | 收录某些奇怪的视频。 | [2026-12-27](daily/2026-12-27.md) |
 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Unofficial Firefox VPN client for Android, Windows, macOS, a… | [2026-12-26](daily/2026-12-26.md) |
 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a… | [2026-12-25](daily/2026-12-25.md) |
 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial… | [2026-12-24](daily/2026-12-24.md) |
@@ -227,12 +232,13 @@
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansibl… | [2026-11-01](daily/2026-11-01.md) |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, He… | [2026-10-26](daily/2026-10-26.md) |
 
-## 🌐 Web 开发（26）
+## 🌐 Web 开发（27）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-27](daily/2026-12-27.md) |
+| [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | （无简介） | [2026-12-27](daily/2026-12-27.md) |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any… | [2026-12-26](daily/2026-12-26.md) |
-| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-26](daily/2026-12-26.md) |
 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performan… | [2026-12-26](daily/2026-12-26.md) |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | web development for the rest of us | [2026-12-24](daily/2026-12-24.md) |
 | [solidjs/solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library fo… | [2026-12-24](daily/2026-12-24.md) |
@@ -307,10 +313,11 @@
 | --- | --- | --- |
 | [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术… | [2026-10-25](daily/2026-10-25.md) |
 
-## 📦 其他（26）
+## 📦 其他（27）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | [2026-12-27](daily/2026-12-27.md) |
 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo. | [2026-12-25](daily/2026-12-25.md) |
 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | [2026-12-24](daily/2026-12-24.md) |
 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | [2026-12-24](daily/2026-12-24.md) |
