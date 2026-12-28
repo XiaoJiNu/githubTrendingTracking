@@ -2,19 +2,24 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（197）
+## 🤖 AI / 机器学习（201）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings … | [2026-12-27](daily/2026-12-27.md) |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & s… | [2026-12-28](daily/2026-12-28.md) |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more signal. \| 用… | [2026-12-28](daily/2026-12-28.md) |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-28](daily/2026-12-28.md) |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-28](daily/2026-12-28.md) |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-28](daily/2026-12-28.md) |
+| [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent | [2026-12-28](daily/2026-12-28.md) |
+| [openai/whisper](https://github.com/openai/whisper) | Robust Speech Recognition via Large-Scale Weak Supervision | [2026-12-28](daily/2026-12-28.md) |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built on patched… | [2026-12-28](daily/2026-12-28.md) |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and Android devi… | [2026-12-28](daily/2026-12-28.md) |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation, robotics,… | [2026-12-28](daily/2026-12-28.md) |
 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and a… | [2026-12-27](daily/2026-12-27.md) |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. H… | [2026-12-27](daily/2026-12-27.md) |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building p… | [2026-12-27](daily/2026-12-27.md) |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-27](daily/2026-12-27.md) |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-27](daily/2026-12-27.md) |
 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, … | [2026-12-27](daily/2026-12-27.md) |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-27](daily/2026-12-27.md) |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent | [2026-12-27](daily/2026-12-27.md) |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, an… | [2026-12-26](daily/2026-12-26.md) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. C… | [2026-12-26](daily/2026-12-26.md) |
 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code written b… | [2026-12-26](daily/2026-12-26.md) |
@@ -181,7 +186,6 @@
 | [xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | One has no future if one couldn't teach themself. | [2026-10-29](daily/2026-10-29.md) |
 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 📨 The ultimate agentic social media scheduling tool 🤖 | [2026-10-28](daily/2026-10-28.md) |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner for AI agent skills. Detect vulnerabilities… | [2026-10-27](daily/2026-10-27.md) |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & s… | [2026-10-27](daily/2026-10-27.md) |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑… | [2026-10-27](daily/2026-10-27.md) |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claude Code behavior, der… | [2026-10-27](daily/2026-10-27.md) |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-… | [2026-10-26](daily/2026-10-26.md) |
@@ -208,8 +212,8 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills … | [2026-12-28](daily/2026-12-28.md) |
 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works … | [2026-12-27](daily/2026-12-27.md) |
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills … | [2026-12-27](daily/2026-12-27.md) |
 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | 收录某些奇怪的视频。 | [2026-12-27](daily/2026-12-27.md) |
 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Unofficial Firefox VPN client for Android, Windows, macOS, a… | [2026-12-26](daily/2026-12-26.md) |
 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a… | [2026-12-25](daily/2026-12-25.md) |
@@ -232,10 +236,11 @@
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansibl… | [2026-11-01](daily/2026-11-01.md) |
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, He… | [2026-10-26](daily/2026-10-26.md) |
 
-## 🌐 Web 开发（27）
+## 🌐 Web 开发（28）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from… | [2026-12-28](daily/2026-12-28.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-27](daily/2026-12-27.md) |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | （无简介） | [2026-12-27](daily/2026-12-27.md) |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any… | [2026-12-26](daily/2026-12-26.md) |
@@ -317,7 +322,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | [2026-12-27](daily/2026-12-27.md) |
+| [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | [2026-12-28](daily/2026-12-28.md) |
 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo. | [2026-12-25](daily/2026-12-25.md) |
 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | [2026-12-24](daily/2026-12-24.md) |
 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | [2026-12-24](daily/2026-12-24.md) |
