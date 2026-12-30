@@ -8,20 +8,20 @@
 - 🗂 分类索引：[`categories.md`](./categories.md) （按用途归类，找工具直接查这里）
 
 <!-- LATEST:START -->
-### 最新一期 · 2026-12-29
+### 最新一期 · 2026-12-30
 
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 - [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
-- [NVIDIA/warp](https://github.com/NVIDIA/warp) — A Python framework for GPU-accelerated simulation, robotics, and machine learning.
-- [lusor-ai/lusor](https://github.com/lusor-ai/lusor) — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
-- [google/or-tools](https://github.com/google/or-tools) — Google's Operations Research tools:
-- [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory.
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) — We're rebuilding and open-sourcing the world’s software from scratch.
 
-> 完整 Top 11 见 [当日日报](daily/2026-12-29.md)，分类索引见 [categories.md](categories.md)。
+> 完整 Top 11 见 [当日日报](daily/2026-12-30.md)，分类索引见 [categories.md](categories.md)。
 <!-- LATEST:END -->
 
 ## 内容设计（为什么这样组织）

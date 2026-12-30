@@ -414,10 +414,10 @@
     "url": "https://github.com/pbakaus/impeccable",
     "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "lang": "Rust",
-    "stars": "98,555",
-    "today_stars": "1,338 stars today",
+    "stars": "133,304",
+    "today_stars": "561 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-01"
+    "date": "2026-12-30"
   },
   "pollen-robotics/microduck": {
     "name": "pollen-robotics/microduck",
@@ -534,10 +534,10 @@
     "url": "https://github.com/Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "lang": "Python",
-    "stars": "129,251",
-    "today_stars": "2,232 stars today",
+    "stars": "130,740",
+    "today_stars": "1,676 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "gitroomhq/postiz-app": {
     "name": "gitroomhq/postiz-app",
@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "353,213",
-    "today_stars": "1,170 stars today",
+    "stars": "361,344",
+    "today_stars": "1,134 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-20"
+    "date": "2026-12-30"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -1044,10 +1044,10 @@
     "url": "https://github.com/Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "lang": "Python",
-    "stars": "23,061",
-    "today_stars": "1,853 stars today",
+    "stars": "24,171",
+    "today_stars": "1,197 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "scenario-labs/skills": {
     "name": "scenario-labs/skills",
@@ -1914,10 +1914,10 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "28,862",
-    "today_stars": "1,546 stars today",
+    "stars": "30,922",
+    "today_stars": "2,508 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "Infisical/infisical": {
     "name": "Infisical/infisical",
@@ -2184,10 +2184,10 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "272,899",
-    "today_stars": "671 stars today",
+    "stars": "277,740",
+    "today_stars": "390 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-16"
+    "date": "2026-12-30"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
@@ -2954,10 +2954,10 @@
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "lang": "Python",
-    "stars": "11,597",
-    "today_stars": "1,492 stars today",
+    "stars": "13,800",
+    "today_stars": "2,086 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "google/or-tools": {
     "name": "google/or-tools",
@@ -3054,10 +3054,10 @@
     "url": "https://github.com/HeyPuter/everything",
     "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
     "lang": "JavaScript",
-    "stars": "15,355",
-    "today_stars": "1,529 stars today",
+    "stars": "18,158",
+    "today_stars": "692 stars today",
     "category": "Web 开发",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
   },
   "lusor-ai/lusor": {
     "name": "lusor-ai/lusor",
@@ -3084,9 +3084,29 @@
     "url": "https://github.com/thisnick/agent-wechat",
     "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
     "lang": "Rust",
-    "stars": "4,385",
-    "today_stars": "841 stars today",
+    "stars": "5,523",
+    "today_stars": "1,877 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
+  },
+  "shinyobjectz/raea": {
+    "name": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "lang": "TypeScript",
+    "stars": "8,356",
+    "today_stars": "295 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-30"
+  },
+  "infiniflow/ragflow": {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "lang": "Go",
+    "stars": "96,867",
+    "today_stars": "280 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-30"
   }
 }
