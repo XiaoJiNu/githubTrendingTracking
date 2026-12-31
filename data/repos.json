@@ -374,10 +374,10 @@
     "url": "https://github.com/OpenBMB/VoxCPM",
     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
     "lang": "Python",
-    "stars": "40,349",
-    "today_stars": "150 stars today",
+    "stars": "46,957",
+    "today_stars": "495 stars today",
     "category": "其他",
-    "date": "2026-10-24"
+    "date": "2026-12-31"
   },
   "nodejs/node": {
     "name": "nodejs/node",
@@ -414,10 +414,10 @@
     "url": "https://github.com/pbakaus/impeccable",
     "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "lang": "Rust",
-    "stars": "133,304",
-    "today_stars": "561 stars today",
+    "stars": "134,303",
+    "today_stars": "1,065 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "pollen-robotics/microduck": {
     "name": "pollen-robotics/microduck",
@@ -584,10 +584,10 @@
     "url": "https://github.com/obra/superpowers",
     "desc": "An agentic skills framework & software development methodology that works.",
     "lang": "Shell",
-    "stars": "340,529",
-    "today_stars": "712 stars today",
+    "stars": "346,321",
+    "today_stars": "541 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-19"
+    "date": "2026-12-31"
   },
   "HKUDS/DeepTutor": {
     "name": "HKUDS/DeepTutor",
@@ -604,10 +604,10 @@
     "url": "https://github.com/togg53192-cmd/jailbreaks",
     "desc": "LIST OF ALL MY JAILBREAKS",
     "lang": "",
-    "stars": "13,218",
-    "today_stars": "726 stars today",
+    "stars": "33,365",
+    "today_stars": "1,164 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-02"
+    "date": "2026-12-31"
   },
   "macro-inc/macro": {
     "name": "macro-inc/macro",
@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "361,344",
-    "today_stars": "1,134 stars today",
+    "stars": "362,812",
+    "today_stars": "1,689 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -1694,10 +1694,10 @@
     "url": "https://github.com/cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
     "lang": "TypeScript",
-    "stars": "21,987",
-    "today_stars": "274 stars today",
+    "stars": "33,336",
+    "today_stars": "2,574 stars today",
     "category": "Web 开发",
-    "date": "2026-12-06"
+    "date": "2026-12-31"
   },
   "jingyaogong/minimind": {
     "name": "jingyaogong/minimind",
@@ -1784,10 +1784,10 @@
     "url": "https://github.com/firecrawl/firecrawl",
     "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "lang": "TypeScript",
-    "stars": "216,278",
-    "today_stars": "966 stars today",
+    "stars": "226,706",
+    "today_stars": "515 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-04"
+    "date": "2026-12-31"
   },
   "nginx/nginx": {
     "name": "nginx/nginx",
@@ -1914,10 +1914,10 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "30,922",
-    "today_stars": "2,508 stars today",
+    "stars": "32,496",
+    "today_stars": "2,052 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "Infisical/infisical": {
     "name": "Infisical/infisical",
@@ -2184,10 +2184,10 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "277,740",
-    "today_stars": "390 stars today",
+    "stars": "278,399",
+    "today_stars": "776 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "zed-industries/gpui": {
     "name": "zed-industries/gpui",
@@ -2954,10 +2954,10 @@
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "lang": "Python",
-    "stars": "13,800",
-    "today_stars": "2,086 stars today",
+    "stars": "15,208",
+    "today_stars": "2,326 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "google/or-tools": {
     "name": "google/or-tools",
@@ -3014,10 +3014,10 @@
     "url": "https://github.com/opendatalab/MinerU",
     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "lang": "Python",
-    "stars": "88,700",
-    "today_stars": "1,071 stars today",
+    "stars": "90,051",
+    "today_stars": "403 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
   },
   "agegr/pi-web": {
     "name": "agegr/pi-web",
@@ -3044,10 +3044,10 @@
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
     "lang": "Python",
-    "stars": "1,902",
-    "today_stars": "532 stars today",
+    "stars": "2,982",
+    "today_stars": "520 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
   },
   "HeyPuter/everything": {
     "name": "HeyPuter/everything",
@@ -3082,12 +3082,12 @@
   "thisnick/agent-wechat": {
     "name": "thisnick/agent-wechat",
     "url": "https://github.com/thisnick/agent-wechat",
-    "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "lang": "Rust",
-    "stars": "5,523",
-    "today_stars": "1,877 stars today",
+    "desc": "Paused. Updates: thisnick.me/updates",
+    "lang": "HTML",
+    "stars": "5,817",
+    "today_stars": "1,024 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "shinyobjectz/raea": {
     "name": "shinyobjectz/raea",
@@ -3104,9 +3104,29 @@
     "url": "https://github.com/infiniflow/ragflow",
     "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "lang": "Go",
-    "stars": "96,867",
-    "today_stars": "280 stars today",
+    "stars": "97,371",
+    "today_stars": "635 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  "coreyhaines31/marketingskills": {
+    "name": "coreyhaines31/marketingskills",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "lang": "JavaScript",
+    "stars": "70,163",
+    "today_stars": "313 stars today",
+    "category": "AI / 机器学习",
+    "date": "2026-12-31"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "lang": "Rust",
+    "stars": "6,482",
+    "today_stars": "1,170 stars today",
+    "category": "系统 / 底层",
+    "date": "2026-12-31"
   }
 }

@@ -2,22 +2,26 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（204）
+## 🤖 AI / 机器学习（205）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with poli… | [2026-12-30](daily/2026-12-30.md) |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with poli… | [2026-12-31](daily/2026-12-31.md) |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-31](daily/2026-12-31.md) |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | [2026-12-31](daily/2026-12-31.md) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-31](daily/2026-12-31.md) |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agent… | [2026-12-31](daily/2026-12-31.md) |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-31](daily/2026-12-31.md) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-31](daily/2026-12-31.md) |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-31](daily/2026-12-31.md) |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-31](daily/2026-12-31.md) |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built on patched… | [2026-12-31](daily/2026-12-31.md) |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Paused. Updates: thisnick.me/updates | [2026-12-31](daily/2026-12-31.md) |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented G… | [2026-12-31](daily/2026-12-31.md) |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents. CRO, copywri… | [2026-12-31](daily/2026-12-31.md) |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & s… | [2026-12-30](daily/2026-12-30.md) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-30](daily/2026-12-30.md) |
 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more signal. \| 用… | [2026-12-30](daily/2026-12-30.md) |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-30](daily/2026-12-30.md) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-30](daily/2026-12-30.md) |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-30](daily/2026-12-30.md) |
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Open source WeChat client alternative for desktop, CLI, API … | [2026-12-30](daily/2026-12-30.md) |
 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, m… | [2026-12-30](daily/2026-12-30.md) |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented G… | [2026-12-30](daily/2026-12-30.md) |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-29](daily/2026-12-29.md) |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built on patched… | [2026-12-29](daily/2026-12-29.md) |
 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and Android devi… | [2026-12-29](daily/2026-12-29.md) |
 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation, robotics,… | [2026-12-29](daily/2026-12-29.md) |
 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-28](daily/2026-12-28.md) |
@@ -65,7 +69,6 @@
 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for researching, imp… | [2026-12-20](daily/2026-12-20.md) |
 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets … | [2026-12-20](daily/2026-12-20.md) |
 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for tracking per… | [2026-12-20](daily/2026-12-20.md) |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-19](daily/2026-12-19.md) |
 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | [2026-12-19](daily/2026-12-19.md) |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes cla… | [2026-12-19](daily/2026-12-19.md) |
 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Asce… | [2026-12-19](daily/2026-12-19.md) |
@@ -122,7 +125,6 @@
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that res… | [2026-12-04](daily/2026-12-04.md) |
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in… | [2026-12-04](daily/2026-12-04.md) |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | OpenVINO™ is an open source toolkit for optimizing and deplo… | [2026-12-04](daily/2026-12-04.md) |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agent… | [2026-12-04](daily/2026-12-04.md) |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copi… | [2026-12-04](daily/2026-12-04.md) |
 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Avoid common App Store and Google Play rejections. Open play… | [2026-12-04](daily/2026-12-04.md) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | The open-source agent for CI/CD reliability. | [2026-12-04](daily/2026-12-04.md) |
@@ -171,7 +173,6 @@
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | [2026-11-03](daily/2026-11-03.md) |
 | [karpathy/nanochat](https://github.com/karpathy/nanochat) | The best ChatGPT that $100 can buy. | [2026-11-03](daily/2026-11-03.md) |
 | [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 | [2026-11-02](daily/2026-11-02.md) |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | [2026-11-02](daily/2026-11-02.md) |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Lightpanda: the headless browser designed for AI and automat… | [2026-11-02](daily/2026-11-02.md) |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | A free, open source, and extensible speech-to-text applicati… | [2026-11-02](daily/2026-11-02.md) |
 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM… | [2026-11-02](daily/2026-11-02.md) |
@@ -243,6 +244,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | [2026-12-31](daily/2026-12-31.md) |
 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from… | [2026-12-30](daily/2026-12-30.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | [2026-12-27](daily/2026-12-27.md) |
 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | （无简介） | [2026-12-27](daily/2026-12-27.md) |
@@ -258,7 +260,6 @@
 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | [2026-12-18](daily/2026-12-18.md) |
 | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | [2026-12-08](daily/2026-12-08.md) |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont… | [2026-12-07](daily/2026-12-07.md) |
-| [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | [2026-12-06](daily/2026-12-06.md) |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node Version Manager - POSIX-compliant bash script to manage… | [2026-11-19](daily/2026-11-19.md) |
 | [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) \| Interactive Histor… | [2026-11-19](daily/2026-11-19.md) |
 | [jquery/jquery](https://github.com/jquery/jquery) | jQuery JavaScript Library | [2026-11-19](daily/2026-11-19.md) |
@@ -272,10 +273,11 @@
 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | ConardLi's open-source Skills collection, featuring web desi… | [2026-11-06](daily/2026-11-06.md) |
 | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘… | [2026-10-29](daily/2026-10-29.md) |
 
-## ⚙️ 系统 / 底层（25）
+## ⚙️ 系统 / 底层（26）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)… | [2026-12-31](daily/2026-12-31.md) |
 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into loca… | [2026-12-26](daily/2026-12-26.md) |
 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | Scalable, Portable and Distributed Gradient Boosting (GBDT, … | [2026-12-24](daily/2026-12-24.md) |
 | [mongodb/mongo](https://github.com/mongodb/mongo) | The MongoDB Database | [2026-12-24](daily/2026-12-24.md) |
@@ -325,6 +327,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati… | [2026-12-31](daily/2026-12-31.md) |
 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | [2026-12-29](daily/2026-12-29.md) |
 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo. | [2026-12-25](daily/2026-12-25.md) |
 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | [2026-12-24](daily/2026-12-24.md) |
@@ -350,5 +353,4 @@
 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | （无简介） | [2026-11-06](daily/2026-11-06.md) |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | [2026-11-02](daily/2026-11-02.md) |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.… | [2026-11-01](daily/2026-11-01.md) |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati… | [2026-10-24](daily/2026-10-24.md) |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to … | [2026-10-23](daily/2026-10-23.md) |
