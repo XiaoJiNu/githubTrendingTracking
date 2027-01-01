@@ -2,26 +2,30 @@
 
 > 按用途归类，同一仓库只保留最近一次上榜记录，点击日期可回到当日日报。
 
-## 🤖 AI / 机器学习（205）
+## 🤖 AI / 机器学习（208）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2027-01-01](daily/2027-01-01.md) |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agent… | [2027-01-01](daily/2027-01-01.md) |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It… | [2027-01-01](daily/2027-01-01.md) |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2027-01-01](daily/2027-01-01.md) |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2027-01-01](daily/2027-01-01.md) |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, m… | [2027-01-01](daily/2027-01-01.md) |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from 30K web… | [2027-01-01](daily/2027-01-01.md) |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 🪓 An orchestration engine for background tasks, AI agents, a… | [2027-01-01](daily/2027-01-01.md) |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | An open-source long-horizon SuperAgent harness that research… | [2027-01-01](daily/2027-01-01.md) |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with poli… | [2026-12-31](daily/2026-12-31.md) |
 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodolo… | [2026-12-31](daily/2026-12-31.md) |
 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | [2026-12-31](daily/2026-12-31.md) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director… | [2026-12-31](daily/2026-12-31.md) |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agent… | [2026-12-31](daily/2026-12-31.md) |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | [2026-12-31](daily/2026-12-31.md) |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | [2026-12-31](daily/2026-12-31.md) |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: character… | [2026-12-31](daily/2026-12-31.md) |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into … | [2026-12-31](daily/2026-12-31.md) |
 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built on patched… | [2026-12-31](daily/2026-12-31.md) |
 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Paused. Updates: thisnick.me/updates | [2026-12-31](daily/2026-12-31.md) |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented G… | [2026-12-31](daily/2026-12-31.md) |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents. CRO, copywri… | [2026-12-31](daily/2026-12-31.md) |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & s… | [2026-12-30](daily/2026-12-30.md) |
 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more signal. \| 用… | [2026-12-30](daily/2026-12-30.md) |
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make. Videos, m… | [2026-12-30](daily/2026-12-30.md) |
 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and Android devi… | [2026-12-29](daily/2026-12-29.md) |
 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation, robotics,… | [2026-12-29](daily/2026-12-29.md) |
 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gem… | [2026-12-28](daily/2026-12-28.md) |
@@ -81,7 +85,6 @@
 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Financial Mar… | [2026-12-16](daily/2026-12-16.md) |
 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护… | [2026-12-16](daily/2026-12-16.md) |
 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod… | [2026-12-14](daily/2026-12-14.md) |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It… | [2026-12-14](daily/2026-12-14.md) |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to find what run… | [2026-12-14](daily/2026-12-14.md) |
 | [openai/skills](https://github.com/openai/skills) | Skills Catalog for Codex | [2026-12-14](daily/2026-12-14.md) |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Examples and guides for using the OpenAI API | [2026-12-14](daily/2026-12-14.md) |
@@ -277,7 +280,7 @@
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
-| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)… | [2026-12-31](daily/2026-12-31.md) |
+| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)… | [2027-01-01](daily/2027-01-01.md) |
 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into loca… | [2026-12-26](daily/2026-12-26.md) |
 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | Scalable, Portable and Distributed Gradient Boosting (GBDT, … | [2026-12-24](daily/2026-12-24.md) |
 | [mongodb/mongo](https://github.com/mongodb/mongo) | The MongoDB Database | [2026-12-24](daily/2026-12-24.md) |
@@ -323,10 +326,11 @@
 | --- | --- | --- |
 | [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术… | [2026-10-25](daily/2026-10-25.md) |
 
-## 📦 其他（27）
+## 📦 其他（28）
 
 | 仓库 | 一句话简介 | 上榜日期 |
 | --- | --- | --- |
+| [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | See, listen, and speak while thinking and acting. | [2027-01-01](daily/2027-01-01.md) |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati… | [2026-12-31](daily/2026-12-31.md) |
 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | [2026-12-29](daily/2026-12-29.md) |
 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo. | [2026-12-25](daily/2026-12-25.md) |
