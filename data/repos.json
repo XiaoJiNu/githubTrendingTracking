@@ -704,10 +704,10 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "363,871",
-    "today_stars": "1,489 stars today",
+    "stars": "365,245",
+    "today_stars": "1,051 stars today",
     "category": "AI / 机器学习",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "pingdotgg/t3code": {
     "name": "pingdotgg/t3code",
@@ -1624,10 +1624,10 @@
     "url": "https://github.com/NVIDIA/SkillEvaluator",
     "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
     "lang": "Python",
-    "stars": "3,924",
-    "today_stars": "312 stars today",
+    "stars": "6,064",
+    "today_stars": "177 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-11-19"
+    "date": "2027-01-02"
   },
   "getarcaneapp/arcane": {
     "name": "getarcaneapp/arcane",
@@ -1784,10 +1784,10 @@
     "url": "https://github.com/firecrawl/firecrawl",
     "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "lang": "TypeScript",
-    "stars": "227,615",
-    "today_stars": "1,189 stars today",
+    "stars": "228,637",
+    "today_stars": "909 stars today",
     "category": "AI / 机器学习",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "nginx/nginx": {
     "name": "nginx/nginx",
@@ -1942,12 +1942,12 @@
   "unslothai/unsloth": {
     "name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
-    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": "82,683",
-    "today_stars": "344 stars today",
+    "stars": "86,708",
+    "today_stars": "200 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-09"
+    "date": "2027-01-02"
   },
   "Niko1221/Strata": {
     "name": "Niko1221/Strata",
@@ -2284,20 +2284,20 @@
     "url": "https://github.com/KeygraphHQ/shannon",
     "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "lang": "TypeScript",
-    "stars": "56,118",
-    "today_stars": "207 stars today",
+    "stars": "56,580",
+    "today_stars": "444 stars today",
     "category": "AI / 机器学习",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "AlexsJones/llmfit": {
     "name": "AlexsJones/llmfit",
     "url": "https://github.com/AlexsJones/llmfit",
     "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "lang": "Rust",
-    "stars": "40,600",
-    "today_stars": "553 stars today",
+    "stars": "42,583",
+    "today_stars": "45 stars today",
     "category": "AI / 机器学习",
-    "date": "2026-12-14"
+    "date": "2027-01-02"
   },
   "antoniaci/blackbird": {
     "name": "antoniaci/blackbird",
@@ -3124,30 +3124,30 @@
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
     "lang": "Rust",
-    "stars": "8,138",
-    "today_stars": "1,774 stars today",
+    "stars": "10,045",
+    "today_stars": "1,564 stars today",
     "category": "系统 / 底层",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "soxoj/maigret": {
     "name": "soxoj/maigret",
     "url": "https://github.com/soxoj/maigret",
     "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "lang": "Python",
-    "stars": "43,153",
-    "today_stars": "152 stars today",
+    "stars": "43,961",
+    "today_stars": "684 stars today",
     "category": "AI / 机器学习",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "hatchet-dev/hatchet": {
     "name": "hatchet-dev/hatchet",
     "url": "https://github.com/hatchet-dev/hatchet",
     "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "lang": "Go",
-    "stars": "8,851",
-    "today_stars": "35 stars today",
+    "stars": "9,232",
+    "today_stars": "309 stars today",
     "category": "AI / 机器学习",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "bytedance/deer-flow": {
     "name": "bytedance/deer-flow",
@@ -3164,9 +3164,59 @@
     "url": "https://github.com/OpenBMB/MiniCPM-o",
     "desc": "See, listen, and speak while thinking and acting.",
     "lang": "Python",
-    "stars": "28,144",
-    "today_stars": "213 stars today",
+    "stars": "28,446",
+    "today_stars": "362 stars today",
     "category": "其他",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
+  },
+  "t8y2/motty": {
+    "name": "t8y2/motty",
+    "url": "https://github.com/t8y2/motty",
+    "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "lang": "Go",
+    "stars": "7,105",
+    "today_stars": "124 stars today",
+    "category": "AI / 机器学习",
+    "date": "2027-01-02"
+  },
+  "google/osv-scanner": {
+    "name": "google/osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "desc": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+    "lang": "Go",
+    "stars": "12,745",
+    "today_stars": "144 stars today",
+    "category": "开发工具",
+    "date": "2027-01-02"
+  },
+  "LadybirdBrowser/ladybird": {
+    "name": "LadybirdBrowser/ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "desc": "Truly independent web browser",
+    "lang": "Rust",
+    "stars": "73,715",
+    "today_stars": "161 stars today",
+    "category": "Web 开发",
+    "date": "2027-01-02"
+  },
+  "huggingface/speech-to-speech": {
+    "name": "huggingface/speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "desc": "Build voice agents with open-source models",
+    "lang": "Python",
+    "stars": "14,896",
+    "today_stars": "195 stars today",
+    "category": "AI / 机器学习",
+    "date": "2027-01-02"
+  },
+  "DavidHDev/react-bits": {
+    "name": "DavidHDev/react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "lang": "JavaScript",
+    "stars": "56,953",
+    "today_stars": "397 stars today",
+    "category": "AI / 机器学习",
+    "date": "2027-01-02"
   }
 }
